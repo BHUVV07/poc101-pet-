@@ -7,7 +7,7 @@ import { ArrowRight, MapPin, Clock, CheckCircle } from 'lucide-react';
 export default function Businesses() {
   // Filter for the 4 primary business branches
   const activeDivisions = divisionsData.filter(div => 
-    ['buddy-kitty', 'garden-area', 'police-chowki', 'wholesale'].includes(div.id)
+    ['buddy-kitty', 'manasa-vet-pharma', 'manasa-pets-mart', 'manasa-vet-pharma-wholesale'].includes(div.id)
   );
 
   return (
@@ -92,7 +92,7 @@ export default function Businesses() {
                     </div>
 
                     <Link 
-                      href={`/divisions/${division.slug}`}
+                      href={`/${division.slug}`}
                       className="inline-flex items-center justify-center gap-2 rounded-full bg-primary hover:bg-primary/95 text-white px-6 py-3 text-xs font-semibold shadow-sm hover:shadow-md transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-primary self-start sm:self-auto"
                       aria-label={`Explore branch page for ${division.name}`}
                     >

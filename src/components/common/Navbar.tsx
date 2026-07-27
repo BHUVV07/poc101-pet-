@@ -33,16 +33,15 @@ export default function Navbar() {
   ];
 
   const divisions = [
-    { id: 'garden-area', name: 'Manasa Vet Pharma', href: '/divisions/garden-area' },
-    { id: 'police-chowki', name: 'Manasa Pets Mart', href: '/divisions/police-chowki' },
-    { id: 'buddy-kitty', name: 'Buddy & Kitty', href: '/divisions/buddy-kitty' },
-    { id: 'wholesale', name: 'Manasa Vet Pharma – Wholesale', href: '/divisions/wholesale' }
+    { id: 'manasa-vet-pharma', name: 'Manasa Vet Pharma', href: '/manasa-vet-pharma' },
+    { id: 'manasa-pets-mart', name: 'Manasa Pets Mart', href: '/manasa-pets-mart' },
+    { id: 'buddy-kitty', name: 'Buddy & Kitty', href: '/buddy-kitty' },
+    { id: 'manasa-vet-pharma-wholesale', name: 'Manasa Vet Pharma – Wholesale', href: '/manasa-vet-pharma-wholesale' },
+    { id: 'pet-step-integrated-supplies', name: 'Pet Step Integrated Supplies', href: '/pet-step-integrated-supplies' }
   ];
 
-  // Derive the active branch from the URL slug dynamically to support static compilation
-  const activeBranchId = pathname?.startsWith('/divisions/') 
-    ? pathname.split('/')[2] 
-    : '';
+  // Derive the active branch by matching the pathname directly
+  const activeBranchId = divisions.find(d => pathname === d.href)?.id || '';
 
   return (
     <>

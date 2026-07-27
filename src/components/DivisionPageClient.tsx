@@ -5,7 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { MapPin, Phone, Clock, Shield, CheckCircle, ExternalLink, Image as ImageIcon, Pill, Syringe, Heart, Droplet, Briefcase, Bone, Tag, Home, Bath, Check, Dog, Bird, Fish } from 'lucide-react';
-import { divisionsData } from '../../../data/divisions';
+import { divisionsData } from '../data/divisions';
 
 function Cow(props: React.SVGProps<SVGSVGElement>) {
   return (
@@ -32,35 +32,35 @@ function Cow(props: React.SVGProps<SVGSVGElement>) {
     </svg>
   );
 }
-import HospitalGallery from '../../../components/HospitalGallery';
+import HospitalGallery from './HospitalGallery';
 import {
   buddyKittyGalleryTitle,
   buddyKittyGallerySubtitle,
   buddyKittyGalleryItems,
-} from '../../../data/buddyKittyGallery';
+} from '../data/buddyKittyGallery';
 import {
   manasaPetsMartGalleryTitle,
   manasaPetsMartGallerySubtitle,
   manasaPetsMartGalleryItems,
-} from '../../../data/manasaPetsMartGallery';
-import { wholesaleImages } from '../../../data/wholesaleImages';
-import HospitalVideoTour from '../../../components/HospitalVideoTour';
-import HospitalTestimonials from '../../../components/HospitalTestimonials';
-import ContactLocation from '../../../components/ContactLocation';
-import { buddyKittyContactData } from '../../../data/buddyKittyContact';
-import VisitStore from '../../../components/VisitStore';
-import { manasaPetsMartContactData } from '../../../data/manasaPetsMartContact';
-import { manasaVetPharmaContactData } from '../../../data/manasaVetPharmaContact';
+} from '../data/manasaPetsMartGallery';
+import { wholesaleImages } from '../data/wholesaleImages';
+import HospitalVideoTour from './HospitalVideoTour';
+import HospitalTestimonials from './HospitalTestimonials';
+import ContactLocation from './ContactLocation';
+import { buddyKittyContactData } from '../data/buddyKittyContact';
+import VisitStore from './VisitStore';
+import { manasaPetsMartContactData } from '../data/manasaPetsMartContact';
+import { manasaVetPharmaContactData } from '../data/manasaVetPharmaContact';
 import {
   pharmaCategoriesTitle,
   pharmaCategoriesSubtitle,
   pharmaCategories,
-} from '../../../data/pharmaProducts';
+} from '../data/pharmaProducts';
 import {
   manasaVetPharmaGalleryTitle,
   manasaVetPharmaGallerySubtitle,
   manasaVetPharmaGalleryItems,
-} from '../../../data/manasaVetPharmaGallery';
+} from '../data/manasaVetPharmaGallery';
 
 export default function DivisionPageClient({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = use(params);
@@ -117,18 +117,18 @@ export default function DivisionPageClient({ params }: { params: Promise<{ slug:
         ) : (
           <div 
             className={`absolute inset-0 bg-cover scale-103 transition-all duration-500 ${
-              division.slug === 'police-chowki' ? 'bg-[50%_15%] opacity-100' :
-              division.slug === 'wholesale' ? 'bg-center opacity-100' : 'bg-center opacity-45'
+              division.slug === 'manasa-pets-mart' ? 'bg-[50%_15%] opacity-100' :
+              division.slug === 'manasa-vet-pharma-wholesale' ? 'bg-center opacity-100' : 'bg-center opacity-45'
             }`}
             style={{ backgroundImage: `url(${division.heroImage})` }}
           />
         )}
-        {division.slug === 'police-chowki' ? (
+        {division.slug === 'manasa-pets-mart' ? (
           <>
             <div className="absolute inset-0 bg-black/35" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
           </>
-        ) : division.slug === 'wholesale' ? (
+        ) : division.slug === 'manasa-vet-pharma-wholesale' ? (
           <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/50 to-black/20" />
         ) : division.slug === 'buddy-kitty' ? (
           <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/45 to-transparent" />
@@ -137,7 +137,7 @@ export default function DivisionPageClient({ params }: { params: Promise<{ slug:
         )}
         
         <div className={`relative mx-auto max-w-4xl px-4 text-center space-y-4 text-white transition-all duration-500 ${
-          division.slug === 'police-chowki' ? 'translate-y-[90px]' :
+          division.slug === 'manasa-pets-mart' ? 'translate-y-[90px]' :
           division.slug === 'buddy-kitty' ? 'translate-y-[80px]' : ''
         }`}>
           <span className="inline-flex items-center gap-1.5 rounded-full bg-primary/20 border border-primary/30 text-primary px-4 py-1 text-xs uppercase tracking-widest font-bold font-mono">
@@ -190,7 +190,7 @@ export default function DivisionPageClient({ params }: { params: Promise<{ slug:
             )}
 
             {/* Services & Products lists */}
-            {division.slug === 'police-chowki' ? (
+            {division.slug === 'manasa-pets-mart' ? (
               <div className="border-t border-surface pt-8 space-y-8">
                 <div className="space-y-3">
                   <h3 className="font-serif text-2xl sm:text-3xl font-bold text-text-dark">
@@ -351,7 +351,7 @@ export default function DivisionPageClient({ params }: { params: Promise<{ slug:
                   </motion.div>
                 </div>
               </div>
-            ) : division.slug === 'garden-area' ? (
+            ) : division.slug === 'manasa-vet-pharma' ? (
               <div className="border-t border-surface pt-8 space-y-8">
                 {/* Title & Subtitle */}
                 <div className="space-y-3">
@@ -567,7 +567,7 @@ export default function DivisionPageClient({ params }: { params: Promise<{ slug:
 
           {division.showcaseImage ? (
             <motion.div 
-              initial={{ opacity: 0, x: division.slug === 'wholesale' ? 0 : 20 }}
+              initial={{ opacity: 0, x: division.slug === 'manasa-vet-pharma-wholesale' ? 0 : 20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.1 }}
@@ -579,7 +579,7 @@ export default function DivisionPageClient({ params }: { params: Promise<{ slug:
                 src={division.slug === 'buddy-kitty' ? "/gallery/hospital/reception-showcase.jpg" : division.showcaseImage}
                 alt={
                   division.slug === 'buddy-kitty' ? "Buddy & Kitty Reception Area" :
-                  division.slug === 'wholesale' ? "Manasa Vet Pharma Wholesale Product Showcase" :
+                  division.slug === 'manasa-vet-pharma-wholesale' ? "Manasa Vet Pharma Wholesale Product Showcase" :
                   `${division.name} Showcase`
                 }
                 loading="lazy"
@@ -656,8 +656,8 @@ export default function DivisionPageClient({ params }: { params: Promise<{ slug:
         />
       )}
 
-      {/* New Reusable Store Gallery Section (Exclusively for police-chowki) */}
-      {division.slug === 'police-chowki' && (
+      {/* New Reusable Store Gallery Section (Exclusively for manasa-pets-mart) */}
+      {division.slug === 'manasa-pets-mart' && (
         <HospitalGallery
           title={manasaPetsMartGalleryTitle}
           subtitle={manasaPetsMartGallerySubtitle}
@@ -670,8 +670,8 @@ export default function DivisionPageClient({ params }: { params: Promise<{ slug:
         />
       )}
 
-      {/* Dedicated Visit Our Store Section (Exclusively for police-chowki) */}
-      {division.slug === 'police-chowki' && (
+      {/* Dedicated Visit Our Store Section (Exclusively for manasa-pets-mart) */}
+      {division.slug === 'manasa-pets-mart' && (
         <VisitStore data={manasaPetsMartContactData} />
       )}
 
@@ -691,24 +691,24 @@ export default function DivisionPageClient({ params }: { params: Promise<{ slug:
       )}
 
       {/* New Products & Categories Section (Exclusively for garden-area and wholesale) */}
-      {(division.slug === 'garden-area' || division.slug === 'wholesale') && (
+      {(division.slug === 'manasa-vet-pharma' || division.slug === 'manasa-vet-pharma-wholesale') && (
         <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-8 border-t border-surface pt-12">
           <div className="text-center max-w-2xl mx-auto space-y-3">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary px-4 py-1 text-xs uppercase tracking-widest font-mono font-bold">
-              {division.slug === 'wholesale' ? 'Wholesale Portfolio' : 'Pharma Portfolio'}
+              {division.slug === 'manasa-vet-pharma-wholesale' ? 'Wholesale Portfolio' : 'Pharma Portfolio'}
             </span>
             <h3 className="font-serif text-3xl font-bold text-text-dark">
-              {division.slug === 'wholesale' ? 'Wholesale Categories' : pharmaCategoriesTitle}
+              {division.slug === 'manasa-vet-pharma-wholesale' ? 'Wholesale Categories' : pharmaCategoriesTitle}
             </h3>
             <p className="text-xs sm:text-sm text-text-light leading-relaxed font-medium">
-              {division.slug === 'wholesale' 
+              {division.slug === 'manasa-vet-pharma-wholesale' 
                 ? 'High-volume clinical distribution channels supplying pharmacies, veterinary labs, and animal hospitals.'
                 : pharmaCategoriesSubtitle}
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {(division.slug === 'wholesale' 
+            {(division.slug === 'manasa-vet-pharma-wholesale' 
               ? [
                   { id: 'w1', name: 'Veterinary Medicines', description: 'Bulk companion, livestock, and equine drug supply lines complying with clinical safety standards.', iconName: 'Pill' },
                   { id: 'w2', name: 'Bulk Pharmacy Distribution', description: 'Direct depot-to-clinic transport networks with qualified cold-chain tracking for wholesale accounts.', iconName: 'Briefcase' },
@@ -754,7 +754,7 @@ export default function DivisionPageClient({ params }: { params: Promise<{ slug:
       )}
 
       {/* Pharmacy Gallery Section (Exclusively for garden-area) */}
-      {division.slug === 'garden-area' && (
+      {division.slug === 'manasa-vet-pharma' && (
         <HospitalGallery
           title={manasaVetPharmaGalleryTitle}
           subtitle={manasaVetPharmaGallerySubtitle}
@@ -768,12 +768,12 @@ export default function DivisionPageClient({ params }: { params: Promise<{ slug:
       )}
 
       {/* Dedicated Visit Our Pharmacy Section (Exclusively for garden-area) */}
-      {division.slug === 'garden-area' && (
+      {division.slug === 'manasa-vet-pharma' && (
         <VisitStore data={manasaVetPharmaContactData} />
       )}
 
       {/* Wholesale Gallery Section (Exclusively for wholesale) */}
-      {division.slug === 'wholesale' && (
+      {division.slug === 'manasa-vet-pharma-wholesale' && (
         <HospitalGallery
           title="Wholesale Gallery"
           subtitle="Explore our wholesale veterinary pharmacy and distribution centre supplying high-quality medicines, vaccines, supplements, and healthcare products across the region."
@@ -792,7 +792,7 @@ export default function DivisionPageClient({ params }: { params: Promise<{ slug:
       )}
 
       {/* Dedicated Visit Our Wholesale Centre Section (Exclusively for wholesale) */}
-      {division.slug === 'wholesale' && (
+      {division.slug === 'manasa-vet-pharma-wholesale' && (
         <VisitStore
           data={{
             title: "Visit Our Wholesale Centre",
@@ -819,7 +819,7 @@ export default function DivisionPageClient({ params }: { params: Promise<{ slug:
       )}
 
       {/* Gallery Section */}
-      {division.slug !== 'buddy-kitty' && division.slug !== 'police-chowki' && division.slug !== 'garden-area' && division.slug !== 'wholesale' && (
+      {division.slug !== 'buddy-kitty' && division.slug !== 'manasa-pets-mart' && division.slug !== 'manasa-vet-pharma' && division.slug !== 'manasa-vet-pharma-wholesale' && (
         <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-6 border-t border-surface pt-12">
           <h3 className="font-serif text-2xl font-bold text-text-dark flex items-center gap-2">
             <ImageIcon className="h-5 w-5 text-primary" />

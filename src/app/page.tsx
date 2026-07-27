@@ -1,37 +1,28 @@
-'use client';
+import type { Metadata } from 'next';
+import HomeClient from './HomeClient';
 
-import Hero from '../components/home/Hero';
-import Ecosystem from '../components/home/Ecosystem';
-import About from '../components/home/About';
-import Businesses from '../components/home/Businesses';
-import WhyChooseUs from '../components/home/WhyChooseUs';
-import Services from '../components/home/Services';
-import Brands from '../components/home/Brands';
-import Gallery from '../components/home/Gallery';
-import Statistics from '../components/home/Statistics';
-import CustomerJourney from '../components/home/CustomerJourney';
-import Testimonials from '../components/home/Testimonials';
-import Locations from '../components/home/Locations';
-import FAQ from '../components/home/FAQ';
-import CTA from '../components/home/CTA';
+export const metadata: Metadata = {
+  title: "Manasa Pets Mart",
+  description: "Your one-stop destination for pet food, accessories, grooming products, and pet essentials in Shivamogga.",
+  keywords: "veterinary pharmacy, vet medicines, B2B vet supply, animal clinic, Buddy Kitty hospital, Manasa Vet Pharma, Shivamogga",
+  alternates: {
+    canonical: "https://www.manasavetpharma.com/",
+  },
+  openGraph: {
+    title: "Manasa Pets Mart",
+    description: "Your one-stop destination for pet food, accessories, grooming products, and pet essentials in Shivamogga.",
+    type: "website",
+    url: "https://www.manasavetpharma.com/",
+    images: ["/manasa-logo.png"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Manasa Pets Mart",
+    description: "Your one-stop destination for pet food, accessories, grooming products, and pet essentials in Shivamogga.",
+    images: ["/manasa-logo.png"],
+  }
+};
 
-export default function Home() {
-  return (
-    <div className="w-full bg-brand-bg text-text-dark">
-      <Hero />
-      <Ecosystem />
-      <About />
-      <Businesses />
-      <WhyChooseUs />
-      <Services />
-      <Brands />
-      <Gallery />
-      <Statistics />
-      <CustomerJourney />
-      <Testimonials />
-      <Locations />
-      <FAQ />
-      <CTA />
-    </div>
-  );
+export default function Page() {
+  return <HomeClient />;
 }

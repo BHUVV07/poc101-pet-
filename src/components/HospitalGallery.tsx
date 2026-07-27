@@ -18,6 +18,7 @@ interface HospitalGalleryProps {
   dragFree?: boolean;
   autoplay?: boolean;
   autoplayDelay?: number;
+  showDots?: boolean;
 }
 
 export default function HospitalGallery({
@@ -30,6 +31,7 @@ export default function HospitalGallery({
   dragFree = false,
   autoplay = false,
   autoplayDelay = 3000,
+  showDots = false,
 }: HospitalGalleryProps) {
   const [emblaRef, emblaApi] = useEmblaCarousel({
     align,
@@ -41,6 +43,10 @@ export default function HospitalGallery({
   const [prevBtnEnabled, setPrevBtnEnabled] = useState(false);
   const [nextBtnEnabled, setNextBtnEnabled] = useState(true);
   
+  // Pagination Dots State
+  const [selectedIndex, setSelectedIndex] = useState(0);
+  const [scrollSnaps, setScrollSnaps] = useState<number[]>([]);
+
   // Lightbox State
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [activeImageIndex, setActiveImageIndex] = useState(0);
@@ -56,25 +62,50 @@ export default function HospitalGallery({
     if (emblaApi) emblaApi.scrollNext();
   }, [emblaApi]);
 
+  const scrollTo = useCallback((index: number) => {
+    if (emblaApi) emblaApi.scrollTo(index);
+  }, [emblaApi]);
+
   const onSelect = useCallback(() => {
     if (!emblaApi) return;
+    setSelectedIndex(emblaApi.selectedScrollSnap());
     setPrevBtnEnabled(emblaApi.canScrollPrev());
     setNextBtnEnabled(emblaApi.canScrollNext());
   }, [emblaApi]);
 
   useEffect(() => {
     if (!emblaApi) return;
+    setScrollSnaps(emblaApi.scrollSnapList());
     const timeoutId = setTimeout(() => {
       onSelect();
     }, 0);
     emblaApi.on('select', onSelect);
-    emblaApi.on('reInit', onSelect);
+    emblaApi.on('reInit', () => {
+      setScrollSnaps(emblaApi.scrollSnapList());
+      onSelect();
+    });
     return () => {
       clearTimeout(timeoutId);
       emblaApi.off('select', onSelect);
-      emblaApi.off('reInit', onSelect);
     };
   }, [emblaApi, onSelect]);
+
+  // Keyboard navigation
+  useEffect(() => {
+    if (!emblaApi) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (document.activeElement?.tagName === 'INPUT' || document.activeElement?.tagName === 'TEXTAREA') {
+        return;
+      }
+      if (e.key === 'ArrowLeft') {
+        emblaApi.scrollPrev();
+      } else if (e.key === 'ArrowRight') {
+        emblaApi.scrollNext();
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [emblaApi]);
 
   useEffect(() => {
     if (!emblaApi || !autoplay) return;
@@ -227,6 +258,22 @@ export default function HospitalGallery({
             ))}
           </div>
         </div>
+
+        {/* Pagination Dots */}
+        {showDots && scrollSnaps.length > 1 && (
+          <div className="flex items-center justify-center gap-2.5 pt-6">
+            {scrollSnaps.map((_, idx) => (
+              <button
+                key={idx}
+                onClick={() => scrollTo(idx)}
+                className={`h-2 rounded-full transition-all duration-300 cursor-pointer ${
+                  selectedIndex === idx ? 'w-8 bg-primary' : 'w-2 bg-surface hover:bg-secondary'
+                }`}
+                aria-label={`Go to slide ${idx + 1}`}
+              />
+            ))}
+          </div>
+        )}
       </div>
 
       {/* Fullscreen Lightbox Modal */}

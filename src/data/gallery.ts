@@ -33,7 +33,7 @@ export const galleryData: GalleryImage[] = [
   {
     id: "gal-5",
     url: "https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?auto=format&fit=crop&q=80&w=800",
-    caption: "Police Chowki Pharmacy - Medication dispense counter",
+    caption: "Manasa Pets Mart - Medication dispense counter",
     category: "retail"
   },
   {

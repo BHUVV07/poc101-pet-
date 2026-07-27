@@ -15,6 +15,8 @@
 }
 
 :root {
+  --font-cormorant: 'Cormorant Garamond', serif;
+  --font-inter: 'Inter', sans-serif;
   --background: #F8F5F0;
   --foreground: #2B2B2B;
 }

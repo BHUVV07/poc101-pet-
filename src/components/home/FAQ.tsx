@@ -23,7 +23,7 @@ export default function FAQ() {
     },
     { 
       q: 'How do I submit or fill a prescription medicine order?', 
-      a: 'You can submit your veterinarian-authorized prescription scripts directly at our retail counter desks at Garden Area or Police Chowki, or contact our pharmacy staff online to verify availability for prompt collections.' 
+      a: 'You can submit your veterinarian-authorized prescription scripts directly at our retail counter desks at Manasa Vet Pharma or Manasa Pets Mart, or contact our pharmacy staff online to verify availability for prompt collections.' 
     },
     { 
       q: 'Are your wholesale medicines available to any partner clinic?', 

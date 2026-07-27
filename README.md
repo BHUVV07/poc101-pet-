@@ -33,7 +33,7 @@ The project has been refactored into a **fully static, informational website** t
   - `services.ts`: Clinic capabilities directory.
   - `products.ts`: Informational catalog of medicine and supplement categories.
   - `gallery.ts`: Shared visual media records.
-* **Next.js Dynamic Segments**: Uses `/divisions/[slug]` App Router dynamic rendering to serve all division pages from a single template.
+* **Next.js Routing**: Uses root-level static pages (`/manasa-pets-mart`, `/buddy-kitty`, `/manasa-vet-pharma`, `/manasa-vet-pharma-wholesale`, `/petstep`) for clean URLs, supported by server-side metadata and structured JSON-LD schemas.
 * **Frameworks**: Next.js 16.2.6 (Turbopack) & React 19.
 * **Styles & Motion**: Tailwind CSS v4, PostCSS, Framer Motion (for premium animations).
 * **Decoupled Backend**: Stripped of active databases (Supabase), Zustand global stores, dynamic auth checks, and admin dashboard panels for flat-file generation.

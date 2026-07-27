@@ -26,11 +26,11 @@ export default function Locations() {
       color: 'border-primary text-primary bg-primary/5'
     },
     {
-      name: 'Manasa Pets Mart (Police Chowki)',
-      address: 'Shop No. 1, 2, 3 & 4,\nBehind Nandita Avenue,\nPolice Chowki,\nVinoba Nagara,\nShivamogga,\nKarnataka – 577204',
+      name: 'Manasa Pets Mart',
+      address: 'Shop No. 1, 2, 3 & 4,\nBehind Nandita Avenue,\nVinoba Nagara,\nShivamogga,\nKarnataka – 577204',
       phone: '+91 97423 52112',
       hours: 'Monday – Saturday:\n10:00 AM – 9:00 PM\n\nSunday:\n10:00 AM – 2:00 PM',
-      mapUrl: 'https://maps.google.com/?q=Police+Chowki+Shivamogga',
+      mapUrl: 'https://maps.google.com/?q=Manasa+Pets+Mart+Shivamogga',
       type: 'Companion Retail',
       color: 'border-secondary text-secondary bg-secondary/5'
     },

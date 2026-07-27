@@ -428,7 +428,7 @@ create policy "Allow admins full access to order items" on public.order_items fo
 
 -- 1. Create Branches Table
 CREATE TABLE IF NOT EXISTS public.branches (
-    id text PRIMARY KEY, -- 'garden-area', 'police-chowki', 'buddy-kitty', 'wholesale', 'petstep'
+    id text PRIMARY KEY, -- 'garden-area', 'manasa-pets-mart', 'buddy-kitty', 'wholesale', 'petstep'
     name text NOT NULL,
     slug text NOT NULL UNIQUE,
     type text NOT NULL CHECK (type IN ('retail', 'hospital', 'wholesale', 'distribution')),

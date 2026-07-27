@@ -16,7 +16,7 @@ export default function Gallery() {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   // Compile wholesale images dynamically from divisionsData
-  const wholesaleImages = (divisionsData.find(d => d.slug === 'wholesale')?.galleryImages || []).map((img, idx) => ({
+  const wholesaleImages = (divisionsData.find(d => d.slug === 'manasa-vet-pharma-wholesale')?.galleryImages || []).map((img, idx) => ({
     id: `wholesale-${idx}`,
     url: img,
     caption: [

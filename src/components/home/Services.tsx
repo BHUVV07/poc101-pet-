@@ -27,7 +27,7 @@ export default function Services() {
     {
       icon: ShoppingBag,
       title: 'Companion Nutrition & Supplies',
-      description: 'Hypoallergenic formulas, metabolic control kibble, joint health supplements, recovery pastes, and travel gear at Police Chowki Mart.',
+      description: 'Hypoallergenic formulas, metabolic control kibble, joint health supplements, recovery pastes, and travel gear at Manasa Pets Mart.',
       cta: 'View Nutrition & Mart Catalog',
       link: '/products',
       color: 'text-secondary border-secondary/20 bg-secondary/5',
@@ -37,7 +37,7 @@ export default function Services() {
       title: 'B2B Wholesale & Logistics',
       description: 'Bulk pharmaceuticals, vaccine biologicals with persistent temperature logs, and diagnostic strip supplies distributed directly to regional clinics.',
       cta: 'Apply for B2B Account',
-      link: '/divisions/wholesale',
+      link: '/manasa-vet-pharma-wholesale',
       color: 'text-accent border-accent/20 bg-accent/5',
     },
   ];

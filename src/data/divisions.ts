@@ -24,9 +24,9 @@ export interface DivisionDetails {
 
 export const divisionsData: DivisionDetails[] = [
   {
-    id: "garden-area",
+    id: "manasa-vet-pharma",
     name: "Manasa Vet Pharma",
-    slug: "garden-area",
+    slug: "manasa-vet-pharma",
     type: "retail",
     heroImage: "/gallery/pharma/IMG_8034.JPG",
     overview: "Licensed retail companion medicine pharmacy supplying Garden Area and surrounding local sectors.",
@@ -60,17 +60,17 @@ export const divisionsData: DivisionDetails[] = [
     showcaseImage: "/gallery/pharma/IMG_8034.JPG"
   },
   {
-    id: "police-chowki",
+    id: "manasa-pets-mart",
     name: "Manasa Pets Mart",
-    slug: "police-chowki",
+    slug: "manasa-pets-mart",
     type: "retail",
     heroImage: "/gallery/mart/hero-banner.jpg",
-    overview: "Specialized companion retail division serving the Police Chowki and outer Shivamogga networks.",
+    overview: "Specialized companion retail division serving the Shivamogga networks.",
     aboutText: "At Manasa Pets Mart, we believe every pet deserves the very best. From nutritious pet food and comfortable bedding to grooming essentials, toys, travel accessories, and daily care products, we offer everything you need under one roof. Our carefully selected products ensure quality, safety, and comfort for your beloved companions.",
-    address: "Police Chowki Junction, Shivamogga, Karnataka 577201",
-    phone: "+91 98765 43212",
-    workingHours: "9:00 AM - 9:00 PM (Daily)",
-    googleMapsLink: "https://maps.google.com/?q=Police+Chowki+Shivamogga",
+    address: "Shop No. 1, 2, 3 & 4, Behind Nandita Avenue, Vinoba Nagara, Shivamogga, Karnataka 577204",
+    phone: "+91 97423 52112",
+    workingHours: "10:00 AM - 9:00 PM (Monday - Saturday), 10:00 AM - 2:00 PM (Sunday)",
+    googleMapsLink: "https://maps.google.com/?q=Manasa+Pets+Mart+Shivamogga",
     servicesAvailable: [
       "Prescription Verification",
       "Therapeutic Diet Consulting",
@@ -136,9 +136,9 @@ export const divisionsData: DivisionDetails[] = [
     showcaseImage: "/gallery/hospital/reception-showcase.jpg"
   },
   {
-    id: "wholesale",
+    id: "manasa-vet-pharma-wholesale",
     name: "Manasa Vet Pharma – Wholesale",
-    slug: "wholesale",
+    slug: "manasa-vet-pharma-wholesale",
     type: "wholesale",
     heroImage: "/gallery/wholesale/hero-banner.jpg",
     overview: "Centralized B2B pharmaceutical supply division serving veterinary clinics and trade partners across the region.",
@@ -230,6 +230,36 @@ export const divisionsData: DivisionDetails[] = [
     galleryImages: [
       "https://images.unsplash.com/photo-1522441815192-d9f04eb0615c?auto=format&fit=crop&q=80&w=800",
       "https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?auto=format&fit=crop&q=80&w=800"
+    ]
+  },
+  {
+    id: "pet-step-integrated-supplies",
+    name: "Pet Step Integrated Supplies Pvt Ltd",
+    slug: "pet-step-integrated-supplies",
+    type: "wholesale",
+    heroImage: "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&q=80&w=1200",
+    overview: "Your Trusted Wholesale Partner for Premium Pet Foods & Accessories.",
+    aboutText: "Pet Step Integrated Supplies Pvt Ltd is committed to providing reliable wholesale solutions for pet businesses. With an extensive product portfolio covering pet nutrition and accessories, the company supports pet stores, veterinary hospitals, and distributors with high-quality products and dependable service.",
+    address: "Shivamogga, Karnataka, India",
+    phone: "+91 89514 45659",
+    workingHours: "9:30 AM - 7:00 PM (Monday - Saturday), Sunday Closed",
+    googleMapsLink: "https://maps.google.com/?q=Pet+Step+Integrated+Supplies+Shivamogga",
+    servicesAvailable: [
+      "Wholesale Distribution",
+      "B2B Logistics Support",
+      "Retail Partner Supply",
+      "Product Sourcing"
+    ],
+    productsAvailable: [
+      "Premium Dog Food",
+      "Premium Cat Food",
+      "Pet Accessories",
+      "Aquarium Fish Food",
+      "Pet Bird Food"
+    ],
+    galleryImages: [
+      "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&q=80&w=800"
     ]
   }
 ];

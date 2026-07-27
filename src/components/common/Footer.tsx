@@ -6,10 +6,11 @@ import { companyDetails } from '../../data/company';
 
 export default function Footer() {
   const divisions = [
-    { name: 'Manasa Vet Pharma', href: '/divisions/garden-area' },
-    { name: 'Manasa Pets Mart', href: '/divisions/police-chowki' },
-    { name: 'Buddy & Kitty Hospital', href: '/divisions/buddy-kitty' },
-    { name: 'Manasa Vet Pharma-Wholesale', href: '/divisions/wholesale' }
+    { name: 'Manasa Vet Pharma', href: '/manasa-vet-pharma' },
+    { name: 'Manasa Pets Mart', href: '/manasa-pets-mart' },
+    { name: 'Buddy & Kitty Hospital', href: '/buddy-kitty' },
+    { name: 'Manasa Vet Pharma-Wholesale', href: '/manasa-vet-pharma-wholesale' },
+    { name: 'Pet Step Integrated Supplies', href: '/pet-step-integrated-supplies' }
   ];
 
   const infoLinks = [

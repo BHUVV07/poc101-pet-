@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 
 interface GalleryCardProps {
   image: string;
@@ -32,10 +33,11 @@ export default function GalleryCard({
     >
       {/* Image wrapper */}
       <div className="w-full flex-1 overflow-hidden relative bg-surface/10">
-        <img
+        <Image
           src={image}
           alt={title || "Gallery image"}
-          loading="lazy"
+          fill
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           className="w-full h-full object-cover transition-transform duration-500 ease-out motion-safe:group-hover:scale-105"
         />
       </div>

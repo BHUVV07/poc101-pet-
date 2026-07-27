@@ -37,7 +37,7 @@ export const MOCK_BANNERS: Banner[] = [
     "title": "Veterinary Pharmaceuticals & Wholesale Supplies",
     "subtitle": "Direct distribution hub supplying certified clinics, pharmacies, and veterinary care centers.",
     "imageUrl": "https://images.unsplash.com/photo-1544568100-847a948585b9?auto=format&fit=crop&q=80&w=1200",
-    "linkUrl": "/wholesale",
+    "linkUrl": "/manasa-vet-pharma-wholesale",
     "isActive": true,
     "displayOrder": 1,
     "createdAt": "2026-06-08T07:24:10.021Z"
@@ -56,9 +56,9 @@ export const MOCK_BANNERS: Banner[] = [
 
 export const MOCK_BRANCHES: Branch[] = [
   {
-    "id": "garden-area",
+    "id": "manasa-vet-pharma",
     "name": "Manasa Vet Pharma",
-    "slug": "garden-area",
+    "slug": "manasa-vet-pharma",
     "type": "retail",
     "address": "Garden Area Main Road, Shivamogga, KA",
     "phone": "+919876543211",
@@ -71,13 +71,13 @@ export const MOCK_BRANCHES: Branch[] = [
     "createdAt": "2026-06-08T07:24:10.021Z"
   },
   {
-    "id": "police-chowki",
+    "id": "manasa-pets-mart",
     "name": "Manasa Pets Mart",
-    "slug": "police-chowki",
+    "slug": "manasa-pets-mart",
     "type": "retail",
-    "address": "Police Chowki Junction, Shivamogga, KA",
-    "phone": "+919876543212",
-    "whatsappNumber": "+919876543212",
+    "address": "Vinoba Nagara, Shivamogga, KA",
+    "phone": "+919742352112",
+    "whatsappNumber": "+919742352112",
     "upiId": "manasavet.chowki@ybl",
     "bankName": "ICICI Bank Ltd",
     "accountNumber": "901239084712",
@@ -101,13 +101,13 @@ export const MOCK_BRANCHES: Branch[] = [
     "createdAt": "2026-06-08T07:24:10.021Z"
   },
   {
-    "id": "wholesale",
+    "id": "manasa-vet-pharma-wholesale",
     "name": "Veterinary Wholesale Division",
-    "slug": "wholesale",
+    "slug": "manasa-vet-pharma-wholesale",
     "type": "wholesale",
     "address": "Old Barline Road near Kote, Shivamogga, KA",
-    "phone": "+919876543214",
-    "whatsappNumber": "+919876543214",
+    "phone": "+919886954762",
+    "whatsappNumber": "+919886954762",
     "upiId": "manasavet.wholesale@ybl",
     "bankName": "HDFC Bank Ltd",
     "accountNumber": "50200062391222",

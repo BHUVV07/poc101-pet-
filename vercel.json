@@ -1,0 +1,39 @@
+{
+  "redirects": [
+    {
+      "source": "/divisions/police-chowki",
+      "destination": "/manasa-pets-mart",
+      "permanent": true
+    },
+    {
+      "source": "/divisions/buddy-kitty",
+      "destination": "/buddy-kitty",
+      "permanent": true
+    },
+    {
+      "source": "/divisions/garden-area",
+      "destination": "/manasa-vet-pharma",
+      "permanent": true
+    },
+    {
+      "source": "/divisions/manasa-vet-pharma",
+      "destination": "/manasa-vet-pharma",
+      "permanent": true
+    },
+    {
+      "source": "/divisions/wholesale",
+      "destination": "/manasa-vet-pharma-wholesale",
+      "permanent": true
+    },
+    {
+      "source": "/divisions/manasa-vet-pharma-wholesale",
+      "destination": "/manasa-vet-pharma-wholesale",
+      "permanent": true
+    },
+    {
+      "source": "/divisions/petstep",
+      "destination": "/petstep",
+      "permanent": true
+    }
+  ]
+}

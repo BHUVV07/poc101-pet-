@@ -1,28 +1,66 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Inter } from "next/font/google";
 import "./globals.css";
 import GlobalLayoutWrapper from "../components/common/GlobalLayoutWrapper";
 
-const cormorant = Cormorant_Garamond({
-  variable: "--font-cormorant",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
-  style: ["normal", "italic"],
-});
-
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "Manasa Vet Pharma | Specialty Veterinary Care & Supplies",
-  description: "Specialty veterinary pharmacy, B2B medicines distribution, and professional clinical care hospital. Integrated pet health and apothecary ecosystem in Shivamogga, Karnataka.",
-  keywords: "veterinary pharmacy, vet medicines, B2B vet supply, animal clinic, Buddy Kitty hospital, Manasa Vet Pharma, Shivamogga",
+  metadataBase: new URL("https://www.manasavetpharma.com"),
+
+  title: {
+    default: "Manasa Pets Mart",
+    template: "%s | Manasa Pets Mart",
+  },
+
+  description:
+    "Your one-stop destination for pet food, accessories, grooming products, and pet essentials in Shivamogga.",
+
+  keywords: [
+    "Manasa Pets Mart",
+    "Pet Store Shivamogga",
+    "Pet Food",
+    "Pet Accessories",
+    "Pet Grooming Products",
+    "Veterinary Pharmacy",
+    "Manasa Vet Pharma",
+    "Buddy Kitty Hospital",
+    "Shivamogga",
+  ],
+
+  icons: {
+    icon: "/manasa-logo.png",
+    shortcut: "/manasa-logo.png",
+    apple: "/manasa-logo.png",
+  },
+
   openGraph: {
-    title: "Manasa Vet Pharma | Specialty Veterinary Care & Supplies",
-    description: "Specialty veterinary pharmacy, B2B medicines distribution, and professional clinical care hospital.",
+    title: "Manasa Pets Mart",
+    description:
+      "Your one-stop destination for pet food, accessories, grooming products, and pet essentials in Shivamogga.",
+    url: "https://www.manasavetpharma.com",
+    siteName: "Manasa Pets Mart",
     type: "website",
+    images: [
+      {
+        url: "https://www.manasavetpharma.com/manasa-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Manasa Pets Mart",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Manasa Pets Mart",
+    description:
+      "Your one-stop destination for pet food, accessories, grooming products, and pet essentials in Shivamogga.",
+    images: [
+      "https://www.manasavetpharma.com/manasa-logo.png",
+    ],
+  },
+
+  robots: {
+    index: true,
+    follow: true,
   },
 };
 
@@ -32,15 +70,28 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${cormorant.variable} ${inter.variable} h-full antialiased`}
-    >
+    <html lang="en" className="h-full antialiased">
+      <head>
+        <link
+          rel="preconnect"
+          href="https://fonts.googleapis.com"
+        />
+
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+
+        <link
+          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@100..900&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+
       <body className="min-h-full flex flex-col bg-brand-bg text-text-dark">
         <GlobalLayoutWrapper>{children}</GlobalLayoutWrapper>
       </body>
     </html>
   );
 }
-
-

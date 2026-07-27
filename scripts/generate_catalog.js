@@ -908,9 +908,9 @@ const BRANCHES = [
     createdAt: new Date().toISOString()
   },
   {
-    id: 'police-chowki',
+    id: 'manasa-pets-mart',
     name: 'Police Chowki Retail Store',
-    slug: 'police-chowki',
+    slug: 'manasa-pets-mart',
     type: 'retail',
     address: 'Police Chowki Junction, Shivamogga, KA',
     phone: '+919876543212',
@@ -984,7 +984,7 @@ processedProducts.forEach((p, pIdx) => {
       isBestseller: pIdx % 4 === 0
     });
     assignments.push({
-      branchId: 'police-chowki',
+      branchId: 'manasa-pets-mart',
       stock: Math.max(0, p.stock - 5 + (pIdx % 15)),
       price: null,
       isFeatured: pIdx % 3 === 0,
