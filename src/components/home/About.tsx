@@ -1,18 +1,10 @@
 'use client';
 
 import { companyDetails } from '../../data/company';
-import { Award, Compass, Shield, CalendarDays } from 'lucide-react';
+import { Award, Compass, Shield } from 'lucide-react';
 
 export default function About() {
   const valueIcons = [Award, Compass, Shield];
-
-  // Timeline events representing corporate milestones
-  const milestones = [
-    { year: '2011', event: 'Founded flagship retail pharmacy in Garden Area.' },
-    { year: '2018', event: 'Launched B2B wholesale division near Kote, old Barline.' },
-    { year: '2021', event: 'Established Petstep cold-chain distribution network.' },
-    { year: '2024', event: 'Opened Buddy & Kitty Specialty Hospital on 100 Ft Road.' },
-  ];
 
   return (
     <section className="w-full py-16 md:py-24 bg-brand-bg border-b border-surface/50" id="about">
@@ -68,39 +60,7 @@ export default function About() {
 
         </div>
 
-        {/* Corporate Growth Timeline Block */}
-        <div className="pt-8 border-t border-surface/40 space-y-12">
-          <div className="text-center max-w-2xl mx-auto space-y-3">
-            <h3 className="font-serif text-2xl sm:text-3xl font-bold text-text-dark">
-              Growth Chronology
-            </h3>
-            <p className="text-xs sm:text-sm text-text-light">
-              How we expanded from a single neighborhood apothecary into a complete regional pet healthcare loop.
-            </p>
-          </div>
 
-          {/* Timeline Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 relative">
-            {/* Connection Line */}
-            <div className="hidden lg:block absolute top-[28px] left-[10%] right-[10%] h-0.5 bg-surface z-0 pointer-events-none" />
-            
-            {milestones.map((ms) => (
-              <div key={ms.year} className="relative z-10 flex flex-col items-center lg:items-start text-center lg:text-left space-y-3 group">
-                <div className="h-10 w-10 rounded-full bg-white border border-surface flex items-center justify-center text-primary shadow-sm group-hover:border-primary transition-colors duration-300">
-                  <CalendarDays className="h-4.5 w-4.5" />
-                </div>
-                <div className="space-y-1">
-                  <span className="block font-serif text-xl font-bold text-primary">
-                    {ms.year}
-                  </span>
-                  <p className="text-xs text-text-light leading-relaxed max-w-xs">
-                    {ms.event}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
 
         {/* Core Values declaration */}
         <div className="space-y-8 pt-8 border-t border-surface/40">
