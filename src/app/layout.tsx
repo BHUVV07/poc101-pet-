@@ -26,9 +26,9 @@ export const metadata: Metadata = {
   ],
 
   icons: {
-    icon: "/manasa-logo.webp",
-    shortcut: "/manasa-logo.webp",
-    apple: "/manasa-logo.webp",
+    icon: "/icon.png",
+    shortcut: "/favicon.ico",
+    apple: "/apple-icon.png",
   },
 
   openGraph: {
