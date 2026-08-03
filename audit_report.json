@@ -1,0 +1,208 @@
+{
+  "valid": {
+    "buddyKittyVideos.ts": {
+      "status": "valid",
+      "reason": null,
+      "size": 2560,
+      "exports": [
+        "VideoItem",
+        "buddyKittyVideoTitle",
+        "buddyKittyVideoSubtitle",
+        "buddyKittyVideoItems"
+      ],
+      "bracket_balance": 0,
+      "square_balance": 0
+    },
+    "hospitalImages.ts": {
+      "status": "valid",
+      "reason": null,
+      "size": 426,
+      "exports": [
+        "hospitalImages"
+      ],
+      "bracket_balance": 0,
+      "square_balance": 0
+    },
+    "gallery.ts": {
+      "status": "valid",
+      "reason": null,
+      "size": 1557,
+      "exports": [
+        "GalleryImage",
+        "galleryData"
+      ],
+      "bracket_balance": 0,
+      "square_balance": 0
+    },
+    "martImages.ts": {
+      "status": "valid",
+      "reason": null,
+      "size": 328,
+      "exports": [
+        "martImages"
+      ],
+      "bracket_balance": 0,
+      "square_balance": 0
+    },
+    "hospitalVideos.ts": {
+      "status": "valid",
+      "reason": null,
+      "size": 267,
+      "exports": [
+        "hospitalVideos"
+      ],
+      "bracket_balance": 0,
+      "square_balance": 0
+    },
+    "wholesaleImages.ts": {
+      "status": "valid",
+      "reason": null,
+      "size": 292,
+      "exports": [
+        "wholesaleImages"
+      ],
+      "bracket_balance": 0,
+      "square_balance": 0
+    },
+    "pharmaProducts.ts": {
+      "status": "valid",
+      "reason": null,
+      "size": 1809,
+      "exports": [
+        "PharmaCategory",
+        "pharmaCategoriesTitle",
+        "pharmaCategoriesSubtitle",
+        "pharmaCategories"
+      ],
+      "bracket_balance": 0,
+      "square_balance": 0
+    },
+    "products.ts": {
+      "status": "valid",
+      "reason": null,
+      "size": 3371,
+      "exports": [
+        "ProductCategory",
+        "productsData"
+      ],
+      "bracket_balance": 0,
+      "square_balance": 0
+    },
+    "manasaPetsMartContact.ts": {
+      "status": "valid",
+      "reason": null,
+      "size": 854,
+      "exports": [
+        "manasaPetsMartContactData"
+      ],
+      "bracket_balance": 0,
+      "square_balance": 0
+    },
+    "manasaVetPharmaContact.ts": {
+      "status": "valid",
+      "reason": null,
+      "size": 1425,
+      "exports": [
+        "manasaVetPharmaContactData"
+      ],
+      "bracket_balance": 0,
+      "square_balance": 0
+    },
+    "manasaVetPharmaGallery.ts": {
+      "status": "valid",
+      "reason": null,
+      "size": 2000,
+      "exports": [
+        "manasaVetPharmaGalleryTitle",
+        "manasaVetPharmaGallerySubtitle",
+        "manasaVetPharmaGalleryItems"
+      ],
+      "bracket_balance": 0,
+      "square_balance": 0
+    },
+    "manasaPetsMartGallery.ts": {
+      "status": "valid",
+      "reason": null,
+      "size": 522,
+      "exports": [
+        "manasaPetsMartGalleryTitle",
+        "manasaPetsMartGallerySubtitle",
+        "manasaPetsMartGalleryItems"
+      ],
+      "bracket_balance": 0,
+      "square_balance": 0
+    },
+    "company.ts": {
+      "status": "valid",
+      "reason": null,
+      "size": 1897,
+      "exports": [
+        "CompanyDetails",
+        "companyDetails"
+      ],
+      "bracket_balance": 0,
+      "square_balance": 0
+    },
+    "divisions.ts": {
+      "status": "valid",
+      "reason": null,
+      "size": 11790,
+      "exports": [
+        "DivisionDetails",
+        "divisionsData"
+      ],
+      "bracket_balance": 0,
+      "square_balance": 0
+    },
+    "buddyKittyContact.ts": {
+      "status": "valid",
+      "reason": null,
+      "size": 1319,
+      "exports": [
+        "ContactInfo",
+        "buddyKittyContactData"
+      ],
+      "bracket_balance": 0,
+      "square_balance": 0
+    },
+    "petStepGallery.ts": {
+      "status": "valid",
+      "reason": null,
+      "size": 461,
+      "exports": [
+        "petStepGalleryTitle",
+        "petStepGallerySubtitle",
+        "petStepGalleryItems"
+      ],
+      "bracket_balance": 0,
+      "square_balance": 0
+    },
+    "services.ts": {
+      "status": "valid",
+      "reason": null,
+      "size": 3826,
+      "exports": [
+        "ServiceItem",
+        "servicesData"
+      ],
+      "bracket_balance": 0,
+      "square_balance": 0
+    },
+    "buddyKittyGallery.ts": {
+      "status": "valid",
+      "reason": null,
+      "size": 537,
+      "exports": [
+        "GalleryItem",
+        "buddyKittyGalleryTitle",
+        "buddyKittyGallerySubtitle",
+        "buddyKittyGalleryItems"
+      ],
+      "bracket_balance": 0,
+      "square_balance": 0
+    }
+  },
+  "broken": {},
+  "empty": {},
+  "missing_exports": {}
+}

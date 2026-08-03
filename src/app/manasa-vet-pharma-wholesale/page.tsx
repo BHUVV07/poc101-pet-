@@ -40,7 +40,7 @@ export default async function Page() {
             "@context": "https://schema.org",
             "@type": "WholesaleStore",
             "name": "Manasa Vet Pharma Wholesale",
-            "image": "https://www.manasavetpharma.com/gallery/wholesale/hero-banner.jpg",
+            "image": "https://www.manasavetpharma.com/gallery/wholesale/hero-banner.webp",
             "@id": "https://www.manasavetpharma.com/manasa-vet-pharma-wholesale",
             "url": "https://www.manasavetpharma.com/manasa-vet-pharma-wholesale",
             "telephone": "+91 98869 54762",

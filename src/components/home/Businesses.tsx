@@ -5,9 +5,9 @@ import { divisionsData } from '../../data/divisions';
 import { ArrowRight, MapPin, Clock, CheckCircle } from 'lucide-react';
 
 export default function Businesses() {
-  // Filter for the 4 primary business branches
+  // Filter for the primary business branches (5 divisions)
   const activeDivisions = divisionsData.filter(div => 
-    ['buddy-kitty', 'manasa-vet-pharma', 'manasa-pets-mart', 'manasa-vet-pharma-wholesale'].includes(div.id)
+    ['buddy-kitty', 'manasa-vet-pharma', 'manasa-pets-mart', 'manasa-vet-pharma-wholesale', 'pet-step-integrated-supplies'].includes(div.id)
   );
 
   return (

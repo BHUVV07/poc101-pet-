@@ -40,7 +40,7 @@ export default async function Page() {
             "@context": "https://schema.org",
             "@type": "VeterinaryCare",
             "name": "Buddy & Kitty - Multispeciality Pet Hospital & Grooming",
-            "image": "https://www.manasavetpharma.com/gallery/hospital/hero-banner.jpg",
+            "image": "https://www.manasavetpharma.com/gallery/hospital/hero-banner.webp",
             "@id": "https://www.manasavetpharma.com/buddy-kitty",
             "url": "https://www.manasavetpharma.com/buddy-kitty",
             "telephone": "+91 83108 81168",

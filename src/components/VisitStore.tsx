@@ -1,6 +1,6 @@
 'use client';
 
-import { MapPin, Phone, Clock, Compass, ShoppingBag, Check } from 'lucide-react';
+import { MapPin, Phone, Clock, Compass, ShoppingBag, Check, Mail } from 'lucide-react';
 import { motion, useReducedMotion } from 'framer-motion';
 
 export interface VisitStoreData {
@@ -8,7 +8,8 @@ export interface VisitStoreData {
   subtitle: string;
   storeName: string;
   addressLines: string[];
-  phone: string;
+  phone?: string;
+  email?: string;
   workingHours: string;
   services: string[];
   googleMapsEmbedUrl: string;
@@ -111,19 +112,34 @@ export default function VisitStore({ data }: VisitStoreProps) {
                 </div>
               </div>
 
-              {/* Phone Line Tile */}
-              <div className="p-4 rounded-xl bg-surface/30 border border-surface/30 space-y-2">
-                <span className="text-[10px] uppercase font-bold tracking-wider text-primary flex items-center gap-1.5 font-mono">
-                  <Phone className="h-4 w-4" />
-                  Contact Number
-                </span>
-                <a 
-                  href={`tel:${data.phone.replace(/\s+/g, '')}`} 
-                  className="text-xs text-text-dark font-mono block hover:text-primary transition-colors hover:underline"
-                >
-                  {data.phone}
-                </a>
-              </div>
+              {/* Phone Line or Email Tile */}
+              {data.email ? (
+                <div className="p-4 rounded-xl bg-surface/30 border border-surface/30 space-y-2">
+                  <span className="text-[10px] uppercase font-bold tracking-wider text-primary flex items-center gap-1.5 font-mono">
+                    <Mail className="h-4 w-4" />
+                    Email Address
+                  </span>
+                  <a 
+                    href={`mailto:${data.email}`} 
+                    className="text-xs text-text-dark font-mono block hover:text-primary transition-colors hover:underline"
+                  >
+                    {data.email}
+                  </a>
+                </div>
+              ) : data.phone ? (
+                <div className="p-4 rounded-xl bg-surface/30 border border-surface/30 space-y-2">
+                  <span className="text-[10px] uppercase font-bold tracking-wider text-primary flex items-center gap-1.5 font-mono">
+                    <Phone className="h-4 w-4" />
+                    Contact Number
+                  </span>
+                  <a 
+                    href={`tel:${data.phone.replace(/\s+/g, '')}`} 
+                    className="text-xs text-text-dark font-mono block hover:text-primary transition-colors hover:underline"
+                  >
+                    {data.phone}
+                  </a>
+                </div>
+              ) : null}
 
               {/* Working Hours Tile */}
               <div className="p-4 rounded-xl bg-surface/30 border border-surface/30 space-y-2">

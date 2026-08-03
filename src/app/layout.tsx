@@ -26,9 +26,9 @@ export const metadata: Metadata = {
   ],
 
   icons: {
-    icon: "/manasa-logo.png",
-    shortcut: "/manasa-logo.png",
-    apple: "/manasa-logo.png",
+    icon: "/manasa-logo.webp",
+    shortcut: "/manasa-logo.webp",
+    apple: "/manasa-logo.webp",
   },
 
   openGraph: {
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://www.manasavetpharma.com/manasa-logo.png",
+        url: "https://www.manasavetpharma.com/manasa-logo.webp",
         width: 1200,
         height: 630,
         alt: "Manasa Pets Mart",
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     description:
       "Your one-stop destination for pet food, accessories, grooming products, and pet essentials in Shivamogga.",
     images: [
-      "https://www.manasavetpharma.com/manasa-logo.png",
+      "https://www.manasavetpharma.com/manasa-logo.webp",
     ],
   },
 

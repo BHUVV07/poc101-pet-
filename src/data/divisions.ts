@@ -20,6 +20,7 @@ export interface DivisionDetails {
   rating?: string;
   reviewCount?: string;
   description?: string;
+  heroTitle?: string;
 }
 
 export const divisionsData: DivisionDetails[] = [
@@ -27,44 +28,45 @@ export const divisionsData: DivisionDetails[] = [
     id: "manasa-vet-pharma",
     name: "Manasa Vet Pharma",
     slug: "manasa-vet-pharma",
+    heroTitle: "Trusted Veterinary Pharmacy for Livestock & Farm Animal Healthcare",
     type: "retail",
-    heroImage: "/gallery/pharma/IMG_8034.JPG",
-    overview: "Licensed retail companion medicine pharmacy supplying Garden Area and surrounding local sectors.",
-    aboutText: "Manasa Vet Pharma represents our flagship local pharmacy branch. We stock a wide catalog of critical vet medications, specific kidney and heart formulations, recovery pastes, and dermatological anti-parasitic shampoos. Our companion-care pharmacists are ready to guide you on prescription schedules.",
+    heroImage: "/gallery/pharma/IMG_8034.webp",
+    overview: "Trusted Veterinary Pharmacy for Livestock & Farm Animal Healthcare\nSupplying quality veterinary medicines, vaccines, nutritional supplements, and healthcare solutions for cattle, buffaloes, sheep, goats, poultry, and commercial livestock across Shivamogga and the surrounding regions.",
+    aboutText: "Manasa Vet Pharma is a dedicated veterinary pharmacy specializing in healthcare solutions for livestock and farm animals. We supply a comprehensive range of veterinary medicines, vaccines, nutritional supplements, dewormers, mineral mixtures, reproductive health products, and disease management solutions for cattle, buffaloes, sheep, goats, poultry, and other agricultural animals.\n\nOur pharmacy works closely with veterinarians, dairy farmers, livestock owners, poultry farms, and commercial agricultural businesses to ensure timely access to genuine veterinary products from trusted manufacturers. With a strong focus on animal health, productivity, disease prevention, and responsible veterinary care, we are committed to supporting sustainable livestock farming across Shivamogga and the surrounding regions.",
     address: "Garden Area Main Road, Shivamogga, Karnataka 577201",
     phone: "+91 98765 43211",
     workingHours: "9:00 AM - 9:00 PM (Daily)",
     googleMapsLink: "https://maps.google.com/?q=Garden+Area+Shivamogga",
     servicesAvailable: [
-      "Prescription Dispensing",
-      "Medication Consultation",
-      "Cold-chain Vaccine Storage",
-      "Dermatology Product Selection"
+      "Veterinary Prescription Dispensing",
+      "Livestock Medication Consultation",
+      "Cold-chain Vaccine Storage & Logistics",
+      "Dairy & Poultry Health Guidance"
     ],
     productsAvailable: [
-      "Cardiology & Renal Therapeutics",
-      "Medicated Grooming washes",
-      "Veterinary Supplements & Multi-vitamins",
-      "Therapeutic Kibble & wet nutrition"
+      "Livestock Vaccines & Therapeutics",
+      "Nutritional Supplements & Mineral Mixtures",
+      "Deworming & Parasiticides Solutions",
+      "Reproductive Health & Growth Promoters"
     ],
     galleryImages: [
-      "/gallery/pharma/IMG_8034.JPG",
-      "/gallery/pharma/IMG_8015.JPG",
-      "/gallery/pharma/IMG_8008.JPG",
-      "/gallery/pharma/IMG_8010.JPG",
-      "/gallery/pharma/IMG_8006.JPG",
-      "/gallery/pharma/IMG_8028.JPG",
-      "/gallery/pharma/IMG_8029.JPG",
+      "/gallery/pharma/IMG_8034.webp",
+      "/gallery/pharma/IMG_8015.webp",
+      "/gallery/pharma/IMG_8008.webp",
+      "/gallery/pharma/IMG_8010.webp",
+      "/gallery/pharma/IMG_8006_v2.webp",
+      "/gallery/pharma/IMG_8028.webp",
+      "/gallery/pharma/IMG_8029.webp",
       "/gallery/pharma/IMG_8017.JPG"
     ],
-    showcaseImage: "/gallery/pharma/IMG_8034.JPG"
+    showcaseImage: "/gallery/pharma/IMG_8034.webp"
   },
   {
     id: "manasa-pets-mart",
     name: "Manasa Pets Mart",
     slug: "manasa-pets-mart",
     type: "retail",
-    heroImage: "/gallery/mart/hero-banner.jpg",
+    heroImage: "/gallery/mart/hero-banner.webp",
     overview: "Specialized companion retail division serving the Shivamogga networks.",
     aboutText: "At Manasa Pets Mart, we believe every pet deserves the very best. From nutritious pet food and comfortable bedding to grooming essentials, toys, travel accessories, and daily care products, we offer everything you need under one roof. Our carefully selected products ensure quality, safety, and comfort for your beloved companions.",
     address: "Shop No. 1, 2, 3 & 4, Behind Nandita Avenue, Vinoba Nagara, Shivamogga, Karnataka 577204",
@@ -94,7 +96,7 @@ export const divisionsData: DivisionDetails[] = [
     name: "Buddy & Kitty – Multispeciality Pet Hospital and Grooming",
     slug: "buddy-kitty",
     type: "hospital",
-    heroImage: "/gallery/hospital/hero-banner.jpg",
+    heroImage: "/gallery/hospital/hero-banner.webp",
     overview: "State-of-the-art Multi-Speciality Veterinary Hospital with sterile surgery, in-house lab, and diagnostics.",
     aboutText: "Buddy & Kitty – Multispeciality Pet Hospital and Grooming represents our clinical care center. We host advanced physical therapy rooms, diagnostic digital radiology, soft-tissue surgical suites, and dedicated vaccination lines. We consolidate senior veterinary surgeons and clinical specialists to deliver trusted treatment profiles.",
     address: "100 Ft Road, near Kariyanna Building, Shivamogga, Karnataka 577201",
@@ -133,24 +135,20 @@ export const divisionsData: DivisionDetails[] = [
     galleryImages: [
       "https://images.unsplash.com/photo-1541599540903-216a46ca1ad0?auto=format&fit=crop&q=80&w=800"
     ],
-    showcaseImage: "/gallery/hospital/reception-showcase.jpg"
+    showcaseImage: "/gallery/hospital/reception-showcase.webp"
   },
   {
     id: "manasa-vet-pharma-wholesale",
     name: "Manasa Vet Pharma – Wholesale",
     slug: "manasa-vet-pharma-wholesale",
     type: "wholesale",
-    heroImage: "/gallery/wholesale/hero-banner.jpg",
+    heroImage: "/gallery/wholesale/hero-banner.webp",
     overview: "Centralized B2B pharmaceutical supply division serving veterinary clinics and trade partners across the region.",
     aboutText: "Our B2B Apothecary division handles trade distribution of core companion medicines, bulk surgical equipment, diagnostic sets, and vaccines. We support licensed veterinary pharmacies, private companion animal clinics, and regional animal health depots.",
     address: "1st Floor, 'Abhijnana, Dr CL Ramanna Rd, beside Kote Police Quarters, KR Puram, Shivamogga, Karnataka 577202",
     addressLines: [
-      "1st Floor,",
-      "'Abhijnana',",
-      "Dr. C L Ramanna Road,",
-      "Beside Kote Police Quarters,",
-      "KR Puram,",
-      "Shivamogga – 577202"
+      "1st Floor, 'Abhijnana', Dr. C L Ramanna Road,",
+      "Beside Kote Police Quarters, KR Puram, Shivamogga – 577202"
     ],
     phone: "+91 98869 54762",
     workingHours: "Monday – Saturday\n10:00 AM – 7:30 PM\nSunday Closed",
@@ -180,16 +178,16 @@ export const divisionsData: DivisionDetails[] = [
       }
     ],
     galleryImages: [
-      "/gallery/wholesale/01.jpg",
-      "/gallery/wholesale/02.jpg",
-      "/gallery/wholesale/03.jpg",
-      "/gallery/wholesale/04.jpg",
-      "/gallery/wholesale/05.jpg",
-      "/gallery/wholesale/06.jpg",
-      "/gallery/wholesale/07.jpg",
-      "/gallery/wholesale/08.jpg"
+      "/gallery/wholesale/01.webp",
+      "/gallery/wholesale/02.webp",
+      "/gallery/wholesale/03.webp",
+      "/gallery/wholesale/04.webp",
+      "/gallery/wholesale/05.webp",
+      "/gallery/wholesale/06.webp",
+      "/gallery/wholesale/07.webp",
+      "/gallery/wholesale/08.webp"
     ],
-    showcaseImage: "/gallery/wholesale/about-division.jpg",
+    showcaseImage: "/gallery/wholesale/about-division.webp",
     googleMapsEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7744.9393883971825!2d75.57023837546133!3d13.930615911580954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbba93eaf8e7113%3A0xeee0e5bf472c898b!2sManasa%20Vet%20Pharma%20-%20Wholesale!5e0!3m2!1sen!2sin!4v1783838617087!5m2!1sen!2sin",
     description: "Visit our wholesale veterinary pharmacy and distribution centre supplying high-quality medicines, vaccines, supplements, and healthcare products across the region."
   },
@@ -234,21 +232,21 @@ export const divisionsData: DivisionDetails[] = [
   },
   {
     id: "pet-step-integrated-supplies",
-    name: "Pet Step Integrated Supplies Pvt Ltd",
+    name: "Pet Step Integrated Supplies Pvt. Ltd.",
     slug: "pet-step-integrated-supplies",
     type: "wholesale",
-    heroImage: "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&q=80&w=1200",
+    heroImage: "/gallery/pet-step/hero.webp",
     overview: "Your Trusted Wholesale Partner for Premium Pet Foods & Accessories.",
-    aboutText: "Pet Step Integrated Supplies Pvt Ltd is committed to providing reliable wholesale solutions for pet businesses. With an extensive product portfolio covering pet nutrition and accessories, the company supports pet stores, veterinary hospitals, and distributors with high-quality products and dependable service.",
-    address: "Shivamogga, Karnataka, India",
+    aboutText: "Pet Step Integrated Supplies Pvt. Ltd. is the wholesale distribution division of the Manasa Vet Ecosystem, supplying premium pet food, nutritional products, accessories, grooming essentials, aquarium products, bird supplies, and pet care merchandise to retailers, distributors, veterinary hospitals, breeders, pet stores, and institutional buyers. With a strong distribution network and trusted sourcing, Pet Step ensures consistent product availability, competitive pricing, and reliable logistics for businesses across Karnataka.",
+    address: "Garden Area Main Road",
     phone: "+91 89514 45659",
-    workingHours: "9:30 AM - 7:00 PM (Monday - Saturday), Sunday Closed",
+    workingHours: "9:00 AM – 9:00 PM (Daily)",
     googleMapsLink: "https://maps.google.com/?q=Pet+Step+Integrated+Supplies+Shivamogga",
     servicesAvailable: [
-      "Wholesale Distribution",
-      "B2B Logistics Support",
-      "Retail Partner Supply",
-      "Product Sourcing"
+      "Premium Pet Food Distribution",
+      "Pet Accessories & Lifestyle Products",
+      "Aquarium & Bird Care Supplies",
+      "Bulk Supply for Retailers & Institutions"
     ],
     productsAvailable: [
       "Premium Dog Food",
@@ -258,8 +256,15 @@ export const divisionsData: DivisionDetails[] = [
       "Pet Bird Food"
     ],
     galleryImages: [
-      "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&q=80&w=800"
-    ]
+      "/gallery/pet-step/1.webp",
+      "/gallery/pet-step/2.webp",
+      "/gallery/pet-step/3.webp",
+      "/gallery/pet-step/4.webp",
+      "/gallery/pet-step/5.webp",
+      "/gallery/pet-step/6_v2.webp",
+      "/gallery/pet-step/7.webp",
+      "/gallery/pet-step/8_v2.webp"
+    ],
+    showcaseImage: "/gallery/pet-step/about.webp"
   }
 ];

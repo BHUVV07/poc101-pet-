@@ -13,13 +13,13 @@ export const metadata: Metadata = {
     description: "Your one-stop destination for pet food, accessories, grooming products, and pet essentials in Shivamogga.",
     type: "website",
     url: "https://www.manasavetpharma.com/",
-    images: ["/manasa-logo.png"],
+    images: ["/manasa-logo.webp"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Manasa Pets Mart",
     description: "Your one-stop destination for pet food, accessories, grooming products, and pet essentials in Shivamogga.",
-    images: ["/manasa-logo.png"],
+    images: ["/manasa-logo.webp"],
   }
 };
 

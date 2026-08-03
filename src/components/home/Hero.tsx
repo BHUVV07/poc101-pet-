@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { motion, useReducedMotion } from 'framer-motion';
-import { ArrowRight, Calendar, Phone, Activity, Heart, Shield, ShoppingBag } from 'lucide-react';
+import { ArrowRight, Calendar, Phone, Activity, Heart, Shield, ShoppingBag, Mail } from 'lucide-react';
 
 export default function Hero() {
   const prefersReducedMotion = useReducedMotion();
@@ -85,7 +85,7 @@ export default function Hero() {
   ];
 
   return (
-    <section className="relative min-h-[100vh] lg:h-screen w-full bg-brand-bg overflow-hidden flex items-center border-b border-surface/50">
+    <section className="relative w-full bg-brand-bg overflow-hidden flex items-start pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20 lg:pb-24 border-b border-surface/50">
       
       {/* Background soft glowing blobs */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
@@ -102,7 +102,7 @@ export default function Hero() {
         <div className="absolute inset-0 bg-[radial-gradient(#C9A27E_0.8px,transparent_0.8px)] [background-size:28px_28px] opacity-10" />
       </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-20 lg:py-0">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center h-full">
           
           {/* Left Column: Heading and copy */}
@@ -149,11 +149,11 @@ export default function Hero() {
               </a>
               
               <a
-                href="tel:9886954762"
+                href="mailto:sales@manasavetpharma.com"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 rounded-full bg-white hover:bg-surface/30 border border-surface/85 text-text-dark px-8 py-4 text-sm font-semibold shadow-sm hover:shadow-md transition-all duration-300 hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-secondary"
-                aria-label="Call Manasa Vet Pharma Wholesale Support at 9886954762"
+                aria-label="Email Manasa Vet Pharma Wholesale Support at sales@manasavetpharma.com"
               >
-                <Phone className="h-4.5 w-4.5 text-text-light" />
+                <Mail className="h-4.5 w-4.5 text-text-light" />
                 Manasa Vet Pharma Wholesale Support
               </a>
             </motion.div>

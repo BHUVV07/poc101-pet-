@@ -9,13 +9,13 @@ export async function generateMetadata(): Promise<Metadata> {
   if (!division) return {};
   return {
     title: 'Manasa Vet Pharma | Veterinary Pharmacy in Shivamogga',
-    description: 'Manasa Vet Pharma provides quality veterinary medicines, supplements, and healthcare products for pets and livestock.',
+    description: 'Manasa Vet Pharma provides quality veterinary medicines, vaccines, nutritional supplements, and healthcare products for livestock and farm animals.',
     alternates: {
       canonical: `https://www.manasavetpharma.com/${SLUG}`,
     },
     openGraph: {
       title: 'Manasa Vet Pharma | Veterinary Pharmacy in Shivamogga',
-      description: 'Manasa Vet Pharma provides quality veterinary medicines, supplements, and healthcare products for pets and livestock.',
+      description: 'Manasa Vet Pharma provides quality veterinary medicines, vaccines, nutritional supplements, and healthcare products for livestock and farm animals.',
       images: [division.heroImage],
       url: `https://www.manasavetpharma.com/${SLUG}`,
       type: 'website',
@@ -23,7 +23,7 @@ export async function generateMetadata(): Promise<Metadata> {
     twitter: {
       card: 'summary_large_image',
       title: 'Manasa Vet Pharma | Veterinary Pharmacy in Shivamogga',
-      description: 'Manasa Vet Pharma provides quality veterinary medicines, supplements, and healthcare products for pets and livestock.',
+      description: 'Manasa Vet Pharma provides quality veterinary medicines, vaccines, nutritional supplements, and healthcare products for livestock and farm animals.',
       images: [division.heroImage],
     }
   };
@@ -40,7 +40,7 @@ export default async function Page() {
             "@context": "https://schema.org",
             "@type": "Pharmacy",
             "name": "Manasa Vet Pharma",
-            "image": "https://www.manasavetpharma.com/gallery/pharma/IMG_8034.JPG",
+            "image": "https://www.manasavetpharma.com/gallery/pharma/IMG_8034.webp",
             "@id": "https://www.manasavetpharma.com/manasa-vet-pharma",
             "url": "https://www.manasavetpharma.com/manasa-vet-pharma",
             "telephone": "+91 91647 56699",

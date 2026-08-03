@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
+import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { MapPin, Phone, Clock, Mail, Shield, CheckCircle, ExternalLink, ArrowRight, Dog, Heart, Tag, Fish, Bird, MessageSquare, Compass, Check, ShoppingBag } from 'lucide-react';
 import HospitalGallery from './HospitalGallery';
@@ -69,13 +70,17 @@ export default function PetStepSuppliesClient() {
     <div className="w-full space-y-16 pb-16 bg-brand-bg text-text-dark select-none">
       {/* 1. HERO SECTION */}
       <section className="relative w-full h-[55vh] min-h-[400px] overflow-hidden bg-zinc-950 flex items-center justify-center">
-        <div 
-          className="absolute inset-0 bg-cover bg-center opacity-45 scale-103 transition-all duration-500"
-          style={{ backgroundImage: `url('https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&q=80&w=1200')` }}
+        <Image
+          src="/gallery/pet-step/hero.webp"
+          alt="Pet Step Integrated Supplies wholesale pet products and supplies showcase"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover opacity-45 scale-103 transition-all duration-500"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/45 to-transparent" />
         
-        <div className="relative mx-auto max-w-4xl px-4 text-center space-y-6 text-white">
+        <div className="relative mx-auto max-w-5xl px-4 text-center space-y-6 text-white">
           <motion.span 
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
@@ -88,7 +93,7 @@ export default function PetStepSuppliesClient() {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight"
+            className="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] xl:text-5xl font-bold leading-tight tracking-tight"
           >
             Pet Step Integrated Supplies Pvt Ltd
           </motion.h1>
@@ -119,13 +124,11 @@ export default function PetStepSuppliesClient() {
               Call Now
             </a>
             <a 
-              href="https://wa.me/918951445659"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="mailto:petstepsmg.24@gmail.com"
               className="rounded-full border border-white/30 bg-white/10 hover:bg-white/20 text-white px-8 py-3 text-xs uppercase tracking-wider font-semibold transition-colors inline-flex items-center gap-2"
             >
-              <MessageSquare className="h-4 w-4" />
-              Enquire on WhatsApp
+              <Mail className="h-4 w-4" />
+              Send Enquiry via Email
             </a>
           </motion.div>
         </div>
@@ -158,13 +161,14 @@ export default function PetStepSuppliesClient() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="w-full rounded-2xl overflow-hidden border border-surface/20 shadow-sm"
+            className="w-full h-[320px] relative rounded-2xl overflow-hidden border border-surface/20 shadow-sm"
           >
-            <img 
-              src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&q=80&w=800"
-              alt="Pet Supplies Warehouse"
-              loading="lazy"
-              className="w-full h-[320px] object-cover transition-transform duration-300 hover:scale-103"
+            <Image 
+              src="/gallery/pet-step/about.webp"
+              alt="Pet Step Integrated Supplies wholesale distribution warehouse"
+              fill
+              sizes="(max-w-1024px) 100vw, 33vw"
+              className="object-cover transition-transform duration-300 hover:scale-103"
             />
           </motion.div>
         </div>
@@ -296,24 +300,9 @@ export default function PetStepSuppliesClient() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
-            {/* Google Maps Container */}
-            <div className="w-full min-h-[450px] sm:min-h-[500px] rounded-2xl overflow-hidden shadow-sm border border-surface/30 bg-surface/10 relative">
-              {/* REPLACE_WITH_GOOGLE_MAPS_EMBED_URL */}
-              <div dangerouslySetInnerHTML={{ __html: '<!-- REPLACE_WITH_GOOGLE_MAPS_EMBED_URL -->' }} />
-              <div className="absolute inset-0 flex flex-col items-center justify-center p-8 text-center bg-surface/5">
-                <Compass className="h-10 w-10 text-primary animate-bounce mb-3" />
-                <p className="text-xs font-mono text-text-light">
-                  Google Maps Embed Placeholder
-                </p>
-                <p className="text-[10px] text-text-light/75 max-w-xs mt-1">
-                  The interactive maps iframe will load here once the coordinates are supplied.
-                </p>
-              </div>
-            </div>
-
+          <div className="flex justify-center w-full">
             {/* Store Contact details Card */}
-            <div className="flex flex-col justify-between p-6 sm:p-8 rounded-2xl bg-surface/20 border border-surface/30 shadow-sm transition-all duration-300 hover:shadow-md space-y-8">
+            <div className="max-w-2xl w-full flex flex-col justify-between p-6 sm:p-8 rounded-2xl bg-surface/20 border border-surface/30 shadow-sm transition-all duration-300 hover:shadow-md space-y-8">
               <div className="space-y-4">
                 <div className="space-y-2">
                   <h3 className="font-serif text-2xl font-bold text-text-dark">
@@ -397,16 +386,6 @@ export default function PetStepSuppliesClient() {
                   ))}
                 </ul>
               </div>
-
-              <a
-                href="https://maps.google.com/?q=Pet+Step+Integrated+Supplies+Shivamogga"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full text-center inline-flex items-center justify-center gap-2.5 rounded-full bg-primary hover:bg-primary/95 text-brand-bg py-3.5 text-xs font-bold shadow-sm transition-all duration-300 cursor-pointer"
-              >
-                <Compass className="h-4 w-4" />
-                Directions on Google Maps
-              </a>
             </div>
           </div>
         </motion.section>

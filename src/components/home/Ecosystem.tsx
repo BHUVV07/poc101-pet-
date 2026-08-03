@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { motion, useReducedMotion } from 'framer-motion';
-import { Heart, Activity, ShoppingBag, Shield } from 'lucide-react';
+import { Heart, Activity, ShoppingBag, Shield, Package } from 'lucide-react';
 
 export default function Ecosystem() {
   const prefersReducedMotion = useReducedMotion();
@@ -13,46 +13,62 @@ export default function Ecosystem() {
     {
       id: 'buddy-kitty',
       icon: Heart,
-      title: 'Buddy & Kitty Vet Hospital',
-      description: 'Shivamogga&apos;s leading clinical core. Soft-tissue surgery, diagnostic radiology, and recovery triage.',
+      title: 'Buddy & Kitty',
+      subtitle: 'Vet Hospital & Clinic',
+      description: 'Shivamogga\'s leading clinical core. Soft-tissue surgery, diagnostic radiology, and recovery triage.',
       link: '/buddy-kitty',
       color: 'border-accent text-accent shadow-accent/15',
       glow: 'shadow-accent/20 bg-accent/5',
-      coords: { x: 140, y: 120 }, // Matching SVG connection end
-      posClass: 'left-[5%] top-[5%] md:left-[10%] md:top-[10%] lg:left-[12%] lg:top-[12%]',
+      coords: { x: 140, y: 120 },
+      posClass: 'left-[5%] top-[10%] md:left-[8%] md:top-[12%] lg:left-[10%] lg:top-[12%]',
     },
     {
       id: 'manasa-vet-pharma',
       icon: Activity,
       title: 'Manasa Vet Pharma',
-      description: 'Our prescription apothecary branch in Garden Area. Handing custom dosage verification and anti-parasitics.',
+      subtitle: 'Retail Pharmacy',
+      description: 'Our prescription veterinary pharmacy in Garden Area, supplying livestock medicines, vaccines, and farm animal therapeutics.',
       link: '/manasa-vet-pharma',
       color: 'border-primary text-primary shadow-primary/15',
       glow: 'shadow-primary/20 bg-primary/5',
       coords: { x: 660, y: 120 },
-      posClass: 'right-[5%] top-[5%] md:right-[10%] md:top-[10%] lg:right-[12%] lg:top-[12%]',
+      posClass: 'right-[5%] top-[10%] md:right-[8%] md:top-[12%] lg:right-[10%] lg:top-[12%]',
     },
     {
       id: 'manasa-pets-mart',
       icon: ShoppingBag,
       title: 'Manasa Pets Mart',
+      subtitle: 'Companion Pet Store',
       description: 'A dedicated companion companion-care mart. Stocking therapeutics, kibble, and accessories.',
       link: '/manasa-pets-mart',
       color: 'border-secondary text-secondary shadow-secondary/15',
       glow: 'shadow-secondary/20 bg-secondary/5',
-      coords: { x: 140, y: 480 },
-      posClass: 'left-[5%] bottom-[5%] md:left-[10%] md:bottom-[10%] lg:left-[12%] lg:bottom-[12%]',
+      coords: { x: 100, y: 300 },
+      posClass: 'left-[2%] top-[42%] md:left-[4%] md:top-[42%] lg:left-[6%] lg:top-[42%]',
     },
     {
       id: 'manasa-vet-pharma-wholesale',
       icon: Shield,
-      title: 'Manasa Vet Pharma-Wholesale',
+      title: 'Manasa Vet Pharma',
+      subtitle: 'B2B Wholesale Hub',
       description: 'Our Old Barline B2B hub supplying vaccines, diagnostic kits, and medical storage protocols to regional clinics.',
       link: '/manasa-vet-pharma-wholesale',
       color: 'border-accent text-accent shadow-accent/15',
       glow: 'shadow-accent/20 bg-accent/5',
-      coords: { x: 660, y: 480 },
-      posClass: 'right-[5%] bottom-[5%] md:right-[10%] md:bottom-[10%] lg:right-[12%] lg:bottom-[12%]',
+      coords: { x: 700, y: 300 },
+      posClass: 'right-[2%] top-[42%] md:right-[4%] md:top-[42%] lg:right-[6%] lg:top-[42%]',
+    },
+    {
+      id: 'pet-step-integrated-supplies',
+      icon: Package,
+      title: 'PetStep Supplies',
+      subtitle: 'Pet Food Wholesale',
+      description: 'We distribute premium pet food, bird feeds, and accessories directly to licensed pet stores and local practices.',
+      link: '/pet-step-integrated-supplies',
+      color: 'border-secondary text-secondary shadow-secondary/15',
+      glow: 'shadow-secondary/20 bg-secondary/5',
+      coords: { x: 400, y: 480 },
+      posClass: 'left-1/2 -translate-x-1/2 bottom-[8%] md:bottom-[10%] lg:bottom-[10%]',
     },
   ];
 
@@ -60,9 +76,9 @@ export default function Ecosystem() {
   const getSvgPath = (coords: { x: number; y: number }) => {
     // Start at center (400, 300)
     // Control points curve out left/right then vertical
-    const cx1 = coords.x < 400 ? 300 : 500;
+    const cx1 = coords.x < 400 ? 300 : (coords.x > 400 ? 500 : 400);
     const cy1 = 300;
-    const cx2 = coords.x < 400 ? 250 : 550;
+    const cx2 = coords.x < 400 ? 250 : (coords.x > 400 ? 550 : 400);
     const cy2 = coords.y;
     return `M 400 300 C ${cx1} ${cy1}, ${cx2} ${cy2}, ${coords.x} ${coords.y}`;
   };
@@ -120,6 +136,23 @@ export default function Ecosystem() {
                     opacity={isHovered ? 1 : 0.4}
                     className="transition-all duration-300"
                   />
+                  {/* Circular node at the card endpoint */}
+                  <circle
+                    cx={br.coords.x}
+                    cy={br.coords.y}
+                    r={isHovered ? 5 : 3}
+                    fill={isHovered ? '#6B4F3B' : '#C9A27E'}
+                    opacity={0.6}
+                    className="transition-all duration-300"
+                  />
+                  {/* Circular node at the center hub startpoint */}
+                  <circle
+                    cx={400 + (br.coords.x - 400) * 0.2}
+                    cy={300 + (br.coords.y - 300) * 0.2}
+                    r={3}
+                    fill="#EFE7DC"
+                    opacity={0.5}
+                  />
                 </g>
               );
             })}
@@ -171,9 +204,14 @@ export default function Ecosystem() {
                     <div className={`p-3 rounded-xl border flex items-center justify-center shrink-0 transition-colors ${br.color} ${isHovered ? br.glow : ''}`}>
                       <CardIcon className="h-6 w-6" />
                     </div>
-                    <h3 className="font-serif text-base sm:text-lg font-bold text-text-dark leading-tight">
-                      {br.title}
-                    </h3>
+                    <div className="flex flex-col items-start justify-center">
+                      <h3 className="font-serif text-sm sm:text-base font-bold text-text-dark leading-tight">
+                        {br.title}
+                      </h3>
+                      <span className="text-[9px] md:text-[10px] font-medium tracking-wide text-text-light font-mono uppercase mt-0.5">
+                        {br.subtitle}
+                      </span>
+                    </div>
                   </div>
                 </Link>
               </div>
@@ -213,9 +251,14 @@ export default function Ecosystem() {
                     <div className={`h-12 w-12 rounded-xl border flex items-center justify-center shrink-0 ${br.color} bg-brand-bg`}>
                       <CardIcon className="h-5 w-5" />
                     </div>
-                    <h4 className="font-serif text-base font-bold text-text-dark">
-                      {br.title}
-                    </h4>
+                    <div className="flex flex-col items-start justify-center">
+                      <h4 className="font-serif text-base font-bold text-text-dark leading-tight">
+                        {br.title}
+                      </h4>
+                      <span className="text-[9px] font-medium tracking-wide text-text-light font-mono uppercase mt-0.5">
+                        {br.subtitle}
+                      </span>
+                    </div>
                   </Link>
                 </div>
               );

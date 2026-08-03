@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
@@ -26,8 +27,6 @@ export default function Navbar() {
 
   const navLinks = [
     { name: 'Home', href: '/' },
-    { name: 'Services', href: '/services' },
-    { name: 'Products', href: '/products' },
     { name: 'Blog', href: '/blog' },
     { name: 'About', href: '/about' },
   ];
@@ -53,13 +52,8 @@ export default function Navbar() {
         }`}
       >
         {/* Top Division Selector Bar (Redesigned Ecosystem Switcher) */}
-        <div className="bg-[#2F241E] text-white/80 py-4 border-b border-white/5 relative z-50">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col items-center gap-3">
-            {/* Ecosystem Header */}
-            <span className="text-[10px] uppercase tracking-[0.25em] font-bold text-secondary font-mono leading-none select-none text-center">
-              Manasa Vet Ecosystem
-            </span>
-            
+        <div className="bg-[#2F241E] text-white/80 py-2.5 border-b border-white/5 relative z-50">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col items-center">
             {/* Scrollable container for dynamic island pills */}
             <div className="w-full overflow-x-auto no-scrollbar flex justify-start md:justify-center">
               <div className="flex gap-5 px-2 py-1 mx-auto min-w-max items-center justify-center">
@@ -86,14 +80,34 @@ export default function Navbar() {
         </div>
 
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex h-20 items-center justify-between">
-            {/* Logo */}
-            <div className="flex items-center">
-              <Link href="/" className="group flex items-center gap-1.5">
-                <span className="font-serif text-2xl sm:text-3xl font-bold tracking-wide text-primary">
-                  Manasa Vet Ecosystem
-                </span>
-                <span className="h-1.5 w-1.5 rounded-full bg-accent animate-pulse" />
+          <div className="relative flex min-h-[5rem] py-2 items-center justify-between">
+            {/* Logo & Branding Lockup */}
+            <div className="flex items-center justify-center md:justify-start w-full md:w-auto md:max-w-[40%]">
+              <Link href="/" className="group flex flex-row items-center gap-3 py-1">
+                {/* Logo Image */}
+                <div className="relative h-10 w-10 md:h-12 lg:h-14 aspect-square shrink-0">
+                  <Image
+                    src="/manasa-logo.webp"
+                    alt="Manasa Vet Ecosystem Logo"
+                    fill
+                    priority
+                    sizes="(max-w-768px) 40px, (max-w-1024px) 48px, 56px"
+                    className="object-contain"
+                  />
+                </div>
+
+                {/* Vertical Divider Line */}
+                <div className="h-8 md:h-10 border-l border-surface/50" />
+                
+                {/* Text Group */}
+                <div className="flex flex-col items-start justify-center">
+                  <span className="font-serif text-sm sm:text-base md:text-lg font-bold tracking-wide text-primary leading-none uppercase transition-colors group-hover:text-primary/80">
+                    Manasa Vet Ecosystem
+                  </span>
+                  <span className="text-[8px] md:text-[9px] font-medium tracking-[0.12em] text-text-light uppercase font-mono mt-1 leading-none">
+                    Trusted Since 1997
+                  </span>
+                </div>
               </Link>
             </div>
 
@@ -121,7 +135,7 @@ export default function Navbar() {
             </nav>
 
             {/* Mobile Actions */}
-            <div className="flex items-center space-x-2 md:hidden">
+            <div className="absolute right-0 flex items-center space-x-2 md:hidden">
               <button
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
                 className="rounded-full p-2 text-text-dark/80 transition-colors hover:bg-surface hover:text-primary cursor-pointer"

@@ -1,0 +1,474 @@
+{
+  "broken_imports": [
+    {
+      "source": "src/app/layout.tsx",
+      "import_str": "../components/common/GlobalLayoutWrapper",
+      "target_file": "src/components/common/GlobalLayoutWrapper.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/HomeClient.tsx",
+      "import_str": "../components/home/Hero",
+      "target_file": "src/components/home/Hero.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/HomeClient.tsx",
+      "import_str": "../components/home/Ecosystem",
+      "target_file": "src/components/home/Ecosystem.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/HomeClient.tsx",
+      "import_str": "../components/home/About",
+      "target_file": "src/components/home/About.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/HomeClient.tsx",
+      "import_str": "../components/home/Businesses",
+      "target_file": "src/components/home/Businesses.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/HomeClient.tsx",
+      "import_str": "../components/home/WhyChooseUs",
+      "target_file": "src/components/home/WhyChooseUs.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/HomeClient.tsx",
+      "import_str": "../components/home/Services",
+      "target_file": "src/components/home/Services.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/HomeClient.tsx",
+      "import_str": "../components/home/Brands",
+      "target_file": "src/components/home/Brands.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/HomeClient.tsx",
+      "import_str": "../components/home/Gallery",
+      "target_file": "src/components/home/Gallery.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/HomeClient.tsx",
+      "import_str": "../components/home/Statistics",
+      "target_file": "src/components/home/Statistics.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/HomeClient.tsx",
+      "import_str": "../components/home/CustomerJourney",
+      "target_file": "src/components/home/CustomerJourney.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/HomeClient.tsx",
+      "import_str": "../components/home/Testimonials",
+      "target_file": "src/components/home/Testimonials.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/HomeClient.tsx",
+      "import_str": "../components/home/Locations",
+      "target_file": "src/components/home/Locations.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/HomeClient.tsx",
+      "import_str": "../components/home/FAQ",
+      "target_file": "src/components/home/FAQ.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/HomeClient.tsx",
+      "import_str": "../components/home/CTA",
+      "target_file": "src/components/home/CTA.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/page.tsx",
+      "import_str": "./HomeClient",
+      "target_file": "src/app/HomeClient.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/products/page.tsx",
+      "import_str": "./ProductsClient",
+      "target_file": "src/app/products/ProductsClient.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/manasa-pets-mart/page.tsx",
+      "import_str": "../../components/DivisionPageClient",
+      "target_file": "src/components/DivisionPageClient.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/about/page.tsx",
+      "import_str": "./AboutClient",
+      "target_file": "src/app/about/AboutClient.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/manasa-vet-pharma-wholesale/page.tsx",
+      "import_str": "../../components/DivisionPageClient",
+      "target_file": "src/components/DivisionPageClient.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/blog/page.tsx",
+      "import_str": "./BlogClient",
+      "target_file": "src/app/blog/BlogClient.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/blog/[slug]/page.tsx",
+      "import_str": "./BlogDetailsClient",
+      "target_file": "src/app/blog/[slug]/BlogDetailsClient.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/manasa-vet-pharma/page.tsx",
+      "import_str": "../../components/DivisionPageClient",
+      "target_file": "src/components/DivisionPageClient.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/buddy-kitty/page.tsx",
+      "import_str": "../../components/DivisionPageClient",
+      "target_file": "src/components/DivisionPageClient.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/pet-step-integrated-supplies/page.tsx",
+      "import_str": "../../components/PetStepSuppliesClient",
+      "target_file": "src/components/PetStepSuppliesClient.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/app/services/page.tsx",
+      "import_str": "./ServicesClient",
+      "target_file": "src/app/services/ServicesClient.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/components/VideoGallery.tsx",
+      "import_str": "./HospitalVideoModal",
+      "target_file": "src/components/HospitalVideoModal.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/components/DivisionPageClient.tsx",
+      "import_str": "./HospitalGallery",
+      "target_file": "src/components/HospitalGallery.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/components/DivisionPageClient.tsx",
+      "import_str": "./HospitalVideoTour",
+      "target_file": "src/components/HospitalVideoTour.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/components/DivisionPageClient.tsx",
+      "import_str": "./HospitalTestimonials",
+      "target_file": "src/components/HospitalTestimonials.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/components/DivisionPageClient.tsx",
+      "import_str": "./ContactLocation",
+      "target_file": "src/components/ContactLocation.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/components/DivisionPageClient.tsx",
+      "import_str": "./VisitStore",
+      "target_file": "src/components/VisitStore.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "VisitStoreData",
+        "function"
+      ]
+    },
+    {
+      "source": "src/components/HospitalGallery.tsx",
+      "import_str": "./Lightbox",
+      "target_file": "src/components/Lightbox.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/components/HospitalGallery.tsx",
+      "import_str": "./GalleryCard",
+      "target_file": "src/components/GalleryCard.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/components/PetStepSuppliesClient.tsx",
+      "import_str": "./HospitalGallery",
+      "target_file": "src/components/HospitalGallery.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/components/home/Gallery.tsx",
+      "import_str": "../Lightbox",
+      "target_file": "src/components/Lightbox.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/components/common/GlobalLayoutWrapper.tsx",
+      "import_str": "./Navbar",
+      "target_file": "src/components/common/Navbar.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/components/common/GlobalLayoutWrapper.tsx",
+      "import_str": "./Footer",
+      "target_file": "src/components/common/Footer.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    },
+    {
+      "source": "src/components/common/GlobalLayoutWrapper.tsx",
+      "import_str": "./WhatsAppButton",
+      "target_file": "src/components/common/WhatsAppButton.tsx",
+      "error": "Missing exported symbols",
+      "missing_symbols": [
+        "default"
+      ],
+      "available_exports": [
+        "function"
+      ]
+    }
+  ],
+  "circular_dependencies": []
+}

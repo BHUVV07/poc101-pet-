@@ -107,7 +107,7 @@ export default function DivisionPageClient({ params }: { params: Promise<{ slug:
             className="absolute inset-0 h-[120%] w-full"
           >
             <Image
-              src="/gallery/hospital/hero-banner.jpg"
+              src="/gallery/hospital/hero-banner.webp"
               alt="Buddy & Kitty Multispeciality Pet Hospital"
               fill
               priority
@@ -146,9 +146,16 @@ export default function DivisionPageClient({ params }: { params: Promise<{ slug:
           <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
             {division.name}
           </h1>
-          <p className="text-sm sm:text-base text-zinc-300 max-w-2xl mx-auto leading-relaxed">
-            {division.overview}
-          </p>
+          {division.heroTitle && (
+            <h2 className="text-lg sm:text-xl lg:text-2xl font-medium text-zinc-200 max-w-3xl mx-auto leading-normal">
+              {division.heroTitle}
+            </h2>
+          )}
+          {division.slug !== 'manasa-vet-pharma' && division.overview && (
+            <p className="text-sm sm:text-base text-zinc-300 max-w-2xl mx-auto leading-relaxed">
+              {division.overview}
+            </p>
+          )}
         </div>
       </section>
 
@@ -576,7 +583,7 @@ export default function DivisionPageClient({ params }: { params: Promise<{ slug:
               }`}
             >
               <img 
-                src={division.slug === 'buddy-kitty' ? "/gallery/hospital/reception-showcase.jpg" : division.showcaseImage}
+                src={division.slug === 'buddy-kitty' ? "/gallery/hospital/reception-showcase.webp" : division.showcaseImage}
                 alt={
                   division.slug === 'buddy-kitty' ? "Buddy & Kitty Reception Area" :
                   division.slug === 'manasa-vet-pharma-wholesale' ? "Manasa Vet Pharma Wholesale Product Showcase" :
@@ -805,7 +812,7 @@ export default function DivisionPageClient({ params }: { params: Promise<{ slug:
               "Shivamogga",
               "Karnataka – 577201"
             ],
-            phone: division.phone,
+            email: "sales@manasavetpharma.com",
             workingHours: division.workingHours,
             services: division.servicesAvailable || ["Delivery", "On-site Services"],
             googleMapsEmbedUrl: division.googleMapsEmbedUrl || "https://maps.google.com/maps?q=Manasa%20Vet%20Pharma%20-%20Wholesale&t=&z=16&ie=UTF8&iwloc=B&output=embed",
