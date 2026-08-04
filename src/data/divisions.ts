@@ -89,7 +89,7 @@ export const divisionsData: DivisionDetails[] = [
     galleryImages: [
       "https://images.unsplash.com/photo-1516733725897-1aa73b87c8e8?auto=format&fit=crop&q=80&w=800"
     ],
-    showcaseImage: "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&q=80&w=800"
+    showcaseImage: "/gallery/mart/hero-banner.webp"
   },
   {
     id: "buddy-kitty",
