@@ -130,7 +130,7 @@ export default function Hero() {
               variants={itemVariants}
               className="text-sm sm:text-base lg:text-lg text-text-light max-w-2xl mx-auto lg:mx-0 leading-relaxed text-pretty font-sans"
             >
-              The Manasa Pet Ecosystem bridges Shivamogga&apos;s leading veterinary surgery, certified cold-chain vaccine logistics, and premium companion apothecary services into one connected circle of trust.
+              The Manasa Pet Ecosystem bridges Shivamogga&apos;s leading veterinary healthcare and treatment, certified cold-chain vaccine logistics, and premium companion apothecary services into one connected circle of trust.
             </motion.p>
 
             {/* CTAs */}
