@@ -77,13 +77,13 @@ export default function PetStepSuppliesClient() {
         name: 'Bowlers & Purrfeto',
         specialty: 'Premium Pet Food & Treat Brochure',
         description: 'Complete nutrient-rich formula designed for balanced growth, performance, and general vitality.',
-        catalogPath: '/catalogs/Bowlers%20%26%20Purrfeto%20Combine%20Brochure_07.11.2025_Low%20Report.1_ctc_low.pdf'
+        catalogPath: '/catalogs/Bowlers%20%26%20Purrfeto%20Combine%20Brochure_07.11.2025_Low%20Report.1_ctc_low_compressed%20(1).pdf'
       },
       {
-        name: 'Pet Care Product Detailer',
-        specialty: 'Pet Healthcare & Supplies Catalog',
-        description: 'Comprehensive wholesale catalog featuring pet health supplements, hygiene care, and accessories.',
-        catalogPath: '/catalogs/Pet%20care%20Product%20Detailer-1.pdf'
+        name: 'Pet Food & Care Detailer',
+        specialty: 'Comprehensive Pet Care & Food Catalog',
+        description: 'Detailed wholesale product listings for premium companion animal feeds and daily wellness supplies.',
+        catalogPath: '/catalogs/pet%20food.pdf'
       }
     ],
     'Aquarium Fish Food': [
@@ -91,15 +91,15 @@ export default function PetStepSuppliesClient() {
         name: 'Fish Food Folding Catalogue',
         specialty: 'Ornamental Fish & Aquatic Nutrition',
         description: 'Comprehensive list of premium fish feed solutions, flakes, pellets, and specialized diets.',
-        catalogPath: '/catalogs/Fish%20food%20Folding%20Catalogue.pdf'
+        catalogPath: '/catalogs/Fish%20food%20.pdf'
       }
     ],
     'Pet Bird Food': [
       {
-        name: 'Bird Food Catalogue (with MRP)',
+        name: 'Bird Food Catalogue',
         specialty: 'Avian Seed Blends & Fortified Feeds',
-        description: 'High-quality seed mixtures, specialized treats, and nutrient blends for budget-conscious bird care.',
-        catalogPath: '/catalogs/Bird%20food%20catalogue%20with%20mrp%20copy.pdf'
+        description: 'High-quality seed mixtures, specialized treats, and nutrient blends for bird care.',
+        catalogPath: '/catalogs/Bird%20food.pdf'
       }
     ]
   };
