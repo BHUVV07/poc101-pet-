@@ -84,6 +84,12 @@ export default function PetStepSuppliesClient() {
         specialty: 'Comprehensive Pet Care & Food Catalog',
         description: 'Detailed wholesale product listings for premium companion animal feeds and daily wellness supplies.',
         catalogPath: '/catalogs/pet%20food.pdf'
+      },
+      {
+        name: 'Signature Pet Food',
+        specialty: 'Super-Premium Pet Food Catalog',
+        description: 'Naturally formulated premium nutrition for optimal health and companion longevity.',
+        catalogPath: '/catalogs/signature%20pet%20food.pdf'
       }
     ],
     'Aquarium Fish Food': [
