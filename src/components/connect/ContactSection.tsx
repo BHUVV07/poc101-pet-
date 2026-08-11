@@ -13,21 +13,21 @@ export default function ContactSection({ trackClick }: ContactSectionProps) {
       name: 'Buddy & Kitty Specialty Hospital',
       location: '100 Ft Road, near Kariyanna Building, Vinoba Nagar, Shivamogga – 577204',
       phone: '+91 98869 54762',
-      email: 'info@manasavetpharma.com',
+      email: 'sales@manasavetpharma.com',
       mapUrl: 'https://maps.app.goo.gl/k98tN6Pmxzndf7d1A'
     },
     {
       name: 'Manasa Vet Pharma',
       location: 'Garden Area Main Road, near Gopi Circle, Shivamogga – 577201',
       phone: '+91 89514 45659',
-      email: 'info@manasavetpharma.com',
+      email: 'sales@manasavetpharma.com',
       mapUrl: 'https://maps.app.goo.gl/25B4p4eMndX7e6cBA'
     },
     {
       name: 'Manasa Pets Mart',
       location: 'Garden Area Main Road, near Gopi Circle, Shivamogga – 577201',
       phone: '+91 89514 45659',
-      email: 'info@manasavetpharma.com',
+      email: 'sales@manasavetpharma.com',
       mapUrl: 'https://maps.app.goo.gl/25B4p4eMndX7e6cBA'
     },
     {
@@ -43,6 +43,13 @@ export default function ContactSection({ trackClick }: ContactSectionProps) {
       phone: '+91 89514 45659',
       email: 'petstepsmg.24@gmail.com',
       mapUrl: 'https://maps.google.com/?q=Pet+Step+Integrated+Supplies+Shivamogga'
+    },
+    {
+      name: 'Manasa Vet Pharma – Sirsi',
+      location: 'JRFJ+7HG, Ground Floor, GP Center Court Rd, Yellapur Rd, Sirsi, Karnataka 581401',
+      phone: '8105885598',
+      email: 'sales@manasavetpharma.com',
+      mapUrl: 'https://maps.google.com/?q=JRFJ%2B7HG+Sirsi+Karnataka'
     }
   ];
 

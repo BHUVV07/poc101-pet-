@@ -5,9 +5,9 @@ import { divisionsData } from '../../data/divisions';
 import { ArrowRight, MapPin, Clock, CheckCircle } from 'lucide-react';
 
 export default function Businesses() {
-  // Filter for the primary business branches (5 divisions)
+  // Filter for the primary business branches (6 divisions)
   const activeDivisions = divisionsData.filter(div => 
-    ['buddy-kitty', 'manasa-vet-pharma', 'manasa-pets-mart', 'manasa-vet-pharma-wholesale', 'pet-step-integrated-supplies'].includes(div.id)
+    ['buddy-kitty', 'manasa-vet-pharma', 'manasa-vet-pharma-sirsi', 'manasa-pets-mart', 'manasa-vet-pharma-wholesale', 'pet-step-integrated-supplies'].includes(div.id)
   );
 
   return (
@@ -23,7 +23,7 @@ export default function Businesses() {
             Our Primary Business Units
           </h2>
           <p className="text-sm sm:text-base text-text-light leading-relaxed">
-            Four specialized operations working in synchrony to deliver clinical diagnostics, prescription drugs, wholesale supplies, and companion styling.
+            Specialized operations working in synchrony to deliver clinical diagnostics, prescription drugs, wholesale supplies, and companion styling.
           </p>
         </div>
 
@@ -83,11 +83,23 @@ export default function Businesses() {
                     <div className="space-y-1">
                       <div className="flex items-center gap-1.5 text-xs text-text-light">
                         <MapPin className="h-3.5 w-3.5 text-primary shrink-0" />
-                        <span>{division.address.split(',')[0]}</span>
+                        <span>
+                          {division.id === 'manasa-vet-pharma' 
+                            ? 'Garden Area, Shivamogga' 
+                            : division.id === 'manasa-vet-pharma-sirsi'
+                            ? 'GP Center Court Rd, Sirsi'
+                            : division.address.split(',')[0]}
+                        </span>
                       </div>
                       <div className="flex items-center gap-1.5 text-xs text-text-light">
                         <Clock className="h-3.5 w-3.5 text-accent shrink-0" />
-                        <span>{division.workingHours}</span>
+                        <span>
+                          {division.id === 'manasa-vet-pharma' 
+                            ? 'Mon – Sat (9:30 AM – 8:45 PM)' 
+                            : division.id === 'manasa-vet-pharma-sirsi'
+                            ? 'Mon – Sat (9:00 AM – 8:30 PM)'
+                            : division.workingHours.split('\n')[0]}
+                        </span>
                       </div>
                     </div>
 

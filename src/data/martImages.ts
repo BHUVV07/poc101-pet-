@@ -10,4 +10,5 @@ export const martImages = [
   "/gallery/mart/09.webp",
   "/gallery/mart/10.webp",
   "/gallery/mart/11.webp",
+  "/gallery/mart/12.webp",
 ];

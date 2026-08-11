@@ -31,8 +31,8 @@ export const divisionsData: DivisionDetails[] = [
     heroTitle: "Trusted Veterinary Pharmacy for Livestock & Farm Animal Healthcare",
     type: "retail",
     heroImage: "/gallery/pharma/IMG_8034.webp",
-    overview: "Trusted Veterinary Pharmacy for Livestock & Farm Animal Healthcare\nSupplying quality veterinary medicines, vaccines, nutritional supplements, and healthcare solutions for cattle, buffaloes, sheep, goats, poultry, and commercial livestock across Shivamogga and the surrounding regions.",
-    aboutText: "Manasa Vet Pharma is a dedicated veterinary pharmacy specializing in healthcare solutions for livestock and farm animals. We supply a comprehensive range of veterinary medicines, vaccines, nutritional supplements, dewormers, mineral mixtures, reproductive health products, and disease management solutions for cattle, buffaloes, sheep, goats, poultry, and other agricultural animals.\n\nOur pharmacy works closely with veterinarians, dairy farmers, livestock owners, poultry farms, and commercial agricultural businesses to ensure timely access to genuine veterinary products from trusted manufacturers. With a strong focus on animal health, productivity, disease prevention, and responsible veterinary care, we are committed to supporting sustainable livestock farming across Shivamogga and the surrounding regions.",
+    overview: "Trusted Veterinary Pharmacy for Livestock & Farm Animal Healthcare. Supplying quality veterinary medicines, vaccines, nutritional supplements, and healthcare solutions across our outlets in Garden Area (Shivamogga) and GP Center Court Road (Sirsi).",
+    aboutText: "Manasa Vet Pharma is a dedicated veterinary pharmacy specializing in healthcare solutions for livestock and farm animals. We supply a comprehensive range of veterinary medicines, vaccines, nutritional supplements, dewormers, mineral mixtures, reproductive health products, and disease management solutions for cattle, buffaloes, sheep, goats, poultry, and other agricultural animals.\n\nOperating physical store outlets in both Garden Area (Shivamogga) and GP Center Court Road (Sirsi), we work closely with veterinarians, dairy farmers, livestock owners, and commercial agricultural businesses to ensure timely access to genuine veterinary products from trusted manufacturers. With a strong focus on animal health, productivity, disease prevention, and responsible veterinary care, we are committed to supporting sustainable livestock farming across the region.",
     address: "Garden Area Main Road, Shivamogga, Karnataka 577201",
     phone: "+91 98765 43211",
     workingHours: "9:00 AM - 9:00 PM (Daily)",
@@ -62,6 +62,41 @@ export const divisionsData: DivisionDetails[] = [
     showcaseImage: "/gallery/pharma/IMG_8034.webp"
   },
   {
+    id: "manasa-vet-pharma-sirsi",
+    name: "Manasa Vet Pharma – Sirsi",
+    slug: "manasa-vet-pharma",
+    heroTitle: "Trusted Veterinary Pharmacy - Sirsi Branch",
+    type: "retail",
+    heroImage: "/gallery/pharma/manasa-vet-pharma-sirsi.webp",
+    overview: "Our specialized veterinary pharmacy retail outlet in Sirsi, Karnataka, delivering top-tier livestock medications, farm vaccines, and expert pharmacy consulting.",
+    aboutText: "Operating at GP Center Court Road (Sirsi), our veterinary pharmacy division supplies a comprehensive range of veterinary medicines, livestock vaccines, nutritional supplements, and healthcare products. We work closely with regional veterinary practitioners, livestock owners, and dairy farmers to provide prompt access to genuine animal health products.",
+    address: "GP Center Court Rd, Yellapur Rd, Sirsi, Karnataka – 581401",
+    addressLines: [
+      "JRFJ+7HG, Ground Floor",
+      "GP Center Court Rd, Yellapur Rd",
+      "Sirsi, Karnataka – 581401"
+    ],
+    phone: "8105885598",
+    workingHours: "Monday – Friday: 9:00 AM – 8:30 PM\nSaturday: 9:00 AM – 8:30 PM\nSunday Closed",
+    googleMapsLink: "https://maps.google.com/?q=JRFJ%2B7HG+Sirsi+Karnataka",
+    servicesAvailable: [
+      "Veterinary Prescription Dispensing",
+      "Livestock Medication Consultation",
+      "Cold-chain Vaccine Storage & Logistics",
+      "Dairy & Poultry Health Guidance"
+    ],
+    productsAvailable: [
+      "Livestock Vaccines & Therapeutics",
+      "Nutritional Supplements & Mineral Mixtures",
+      "Deworming & Parasiticides Solutions",
+      "Reproductive Health & Growth Promoters"
+    ],
+    galleryImages: [
+      "/gallery/pharma/manasa-vet-pharma-sirsi.webp"
+    ],
+    showcaseImage: "/gallery/pharma/manasa-vet-pharma-sirsi.webp"
+  },
+  {
     id: "manasa-pets-mart",
     name: "Manasa Pets Mart",
     slug: "manasa-pets-mart",
@@ -89,7 +124,7 @@ export const divisionsData: DivisionDetails[] = [
     galleryImages: [
       "https://images.unsplash.com/photo-1516733725897-1aa73b87c8e8?auto=format&fit=crop&q=80&w=800"
     ],
-    showcaseImage: "/gallery/mart/hero-banner.webp"
+    showcaseImage: "/gallery/mart/store front.webp"
   },
   {
     id: "buddy-kitty",

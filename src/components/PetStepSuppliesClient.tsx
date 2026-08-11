@@ -1,31 +1,53 @@
 'use client';
 
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import Image from 'next/image';
-import { motion } from 'framer-motion';
-import { MapPin, Phone, Clock, Mail, Shield, CheckCircle, ExternalLink, ArrowRight, Dog, Heart, Tag, Fish, Bird, MessageSquare, Compass, Check, ShoppingBag } from 'lucide-react';
+import { motion, AnimatePresence } from 'framer-motion';
+import { MapPin, Phone, Clock, Mail, Shield, CheckCircle, ExternalLink, ArrowRight, Dog, Heart, Tag, Fish, Bird, MessageSquare, Compass, Check, ShoppingBag, X, Download, Eye } from 'lucide-react';
 import HospitalGallery from './HospitalGallery';
 import { petStepGalleryTitle, petStepGallerySubtitle, petStepGalleryItems } from '../data/petStepGallery';
 
 const SLUG = 'pet-step-integrated-supplies';
 
 export default function PetStepSuppliesClient() {
+  const [activeCategory, setActiveCategory] = useState<string | null>(null);
+
   useEffect(() => {
     document.title = 'Pet Step Integrated Supplies Pvt Ltd | Wholesale Pet Food & Accessories';
   }, []);
 
+  useEffect(() => {
+    if (activeCategory !== null) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = '';
+    }
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [activeCategory]);
+
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setActiveCategory(null);
+      }
+    };
+    if (activeCategory !== null) {
+      window.addEventListener('keydown', handleKeyDown);
+    }
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [activeCategory]);
+
   const productCategories = [
     {
-      title: 'Dog Food',
-      description: 'Premium nutrition from trusted brands for all breeds and life stages.',
+      title: 'Pet Food',
+      description: 'Premium nutrition and balanced diets from leading global brands for dogs and cats. Click to view available brands & catalogs.',
       icon: Dog,
-      items: ['Dry Kibble', 'Wet Canned Food', 'Puppy Formulas', 'Breed-Specific Diets', 'Therapeutic Options']
-    },
-    {
-      title: 'Cat Food',
-      description: 'Complete and balanced diets designed for kittens and adult cats.',
-      icon: Heart,
-      items: ['Grain-Free Dry Food', 'Premium Gravy & Jelly', 'Kitten Starter Foods', 'Hairball Control Diets', 'Cat Treats']
+      items: ['Dry Kibble & Wet Food', 'Breed-Specific Diets', 'Puppy & Kitten Formulas', 'Therapeutic Nutrition', 'Premium Treats'],
+      isInteractive: true
     },
     {
       title: 'Pet Accessories',
@@ -35,17 +57,52 @@ export default function PetStepSuppliesClient() {
     },
     {
       title: 'Aquarium Fish Food',
-      description: 'High-quality fish nutrition suitable for ornamental and aquarium species.',
+      description: 'High-quality fish nutrition suitable for ornamental and aquarium species. Click to view available brands & catalogs.',
       icon: Fish,
-      items: ['Flake Food', 'Floating Pellets', 'Slow-Sinking Granules', 'Color Enhancing Feeds', 'Freeze-Dried Foods']
+      items: ['Flake Food', 'Floating Pellets', 'Slow-Sinking Granules', 'Color Enhancing Feeds', 'Freeze-Dried Foods'],
+      isInteractive: true
     },
     {
       title: 'Pet Bird Food',
-      description: 'Nutritious feed blends for parrots, budgies, finches, and other companion birds.',
+      description: 'Nutritious feed blends for parrots, budgies, finches, and other companion birds. Click to view available brands & catalogs.',
       icon: Bird,
-      items: ['Seed Mixtures', 'Nutritional Pellets', 'Breeding Blends', 'Fortified Treats', 'Mineral Supplements']
+      items: ['Seed Mixtures', 'Nutritional Pellets', 'Breeding Blends', 'Fortified Treats', 'Mineral Supplements'],
+      isInteractive: true
     }
   ];
+
+  const categoryBrands: Record<string, { name: string; specialty: string; description: string; catalogPath: string }[]> = {
+    'Pet Food': [
+      {
+        name: 'Bowlers & Purrfeto',
+        specialty: 'Premium Pet Food & Treat Brochure',
+        description: 'Complete nutrient-rich formula designed for balanced growth, performance, and general vitality.',
+        catalogPath: '/catalogs/Bowlers%20%26%20Purrfeto%20Combine%20Brochure_07.11.2025_Low%20Report.1_ctc_low.pdf'
+      },
+      {
+        name: 'Pet Care Product Detailer',
+        specialty: 'Pet Healthcare & Supplies Catalog',
+        description: 'Comprehensive wholesale catalog featuring pet health supplements, hygiene care, and accessories.',
+        catalogPath: '/catalogs/Pet%20care%20Product%20Detailer-1.pdf'
+      }
+    ],
+    'Aquarium Fish Food': [
+      {
+        name: 'Fish Food Folding Catalogue',
+        specialty: 'Ornamental Fish & Aquatic Nutrition',
+        description: 'Comprehensive list of premium fish feed solutions, flakes, pellets, and specialized diets.',
+        catalogPath: '/catalogs/Fish%20food%20Folding%20Catalogue.pdf'
+      }
+    ],
+    'Pet Bird Food': [
+      {
+        name: 'Bird Food Catalogue (with MRP)',
+        specialty: 'Avian Seed Blends & Fortified Feeds',
+        description: 'High-quality seed mixtures, specialized treats, and nutrient blends for budget-conscious bird care.',
+        catalogPath: '/catalogs/Bird%20food%20catalogue%20with%20mrp%20copy.pdf'
+      }
+    ]
+  };
 
   const whyChooseUs = [
     {
@@ -197,11 +254,23 @@ export default function PetStepSuppliesClient() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: index * 0.05 }}
-                  className="p-6 rounded-2xl bg-white border border-surface/50 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between h-full group"
+                  onClick={cat.isInteractive ? () => setActiveCategory(cat.title) : undefined}
+                  role={cat.isInteractive ? 'button' : undefined}
+                  tabIndex={cat.isInteractive ? 0 : undefined}
+                  className={`p-6 rounded-2xl bg-white border border-surface/50 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between h-full group ${
+                    cat.isInteractive ? 'cursor-pointer hover:border-primary/45 focus:outline-none focus:ring-2 focus:ring-primary/20' : ''
+                  }`}
                 >
                   <div className="space-y-4">
-                    <div className="h-10 w-10 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary group-hover:scale-105 transition-transform duration-300">
-                      <IconComponent className="h-5 w-5" />
+                    <div className="flex justify-between items-start">
+                      <div className="h-10 w-10 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary group-hover:scale-105 transition-transform duration-300">
+                        <IconComponent className="h-5 w-5" />
+                      </div>
+                      {cat.isInteractive && (
+                        <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-primary bg-primary/10 px-2.5 py-0.5 rounded-full animate-pulse">
+                          Catalogs Available
+                        </span>
+                      )}
                     </div>
                     <div className="space-y-2">
                       <h4 className="font-serif text-lg font-bold text-text-dark">
@@ -221,6 +290,12 @@ export default function PetStepSuppliesClient() {
                         </li>
                       ))}
                     </ul>
+                    {cat.isInteractive && (
+                      <div className="pt-2 flex justify-end text-xs font-semibold text-primary group-hover:translate-x-0.5 transition-transform duration-300 items-center gap-1">
+                        <span>View Brands & Catalogs</span>
+                        <ArrowRight className="h-3.5 w-3.5" />
+                      </div>
+                    )}
                   </div>
                 </motion.div>
               );
@@ -423,6 +498,92 @@ export default function PetStepSuppliesClient() {
         </motion.section>
 
       </section>
+
+      {/* Brands Dialog Modal */}
+      <AnimatePresence>
+        {activeCategory !== null && (
+          <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
+            {/* Backdrop overlay */}
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              onClick={() => setActiveCategory(null)}
+              className="absolute inset-0 bg-zinc-950/75 backdrop-blur-sm"
+            />
+
+            {/* Modal Dialog Content */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95, y: 15 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              exit={{ opacity: 0, scale: 0.95, y: 15 }}
+              transition={{ type: 'spring', duration: 0.4 }}
+              className="relative w-full max-w-4xl max-h-[85vh] overflow-y-auto bg-[#FAF7F2] rounded-3xl border border-surface/50 shadow-2xl p-6 sm:p-8 md:p-10 focus:outline-none flex flex-col space-y-6"
+            >
+              {/* Close Button */}
+              <button
+                onClick={() => setActiveCategory(null)}
+                className="absolute top-4 right-4 sm:top-6 sm:right-6 h-9 w-9 rounded-full bg-white border border-surface/40 flex items-center justify-center text-text-light hover:text-text-dark hover:shadow-sm transition-all focus:outline-none focus:ring-2 focus:ring-primary/30"
+                aria-label="Close modal"
+              >
+                <X className="h-4 w-4" />
+              </button>
+
+              {/* Header */}
+              <div className="space-y-2 pr-8">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary px-3.5 py-0.5 text-[10px] uppercase tracking-widest font-mono font-bold">
+                  B2B Distribution Catalogs
+                </span>
+                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-text-dark leading-tight">
+                  Premium {activeCategory} Brands
+                </h2>
+                <p className="text-xs sm:text-sm text-text-light max-w-2xl leading-relaxed">
+                  We distribute premium {activeCategory.toLowerCase()} products directly to regional clinics and companion stores. Select a brand below to view its wholesale product catalog.
+                </p>
+              </div>
+
+              {/* Brands Grid */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4 border-t border-surface/20">
+                {(categoryBrands[activeCategory] || []).map((brand) => (
+                  <div
+                    key={brand.name}
+                    className="p-5 rounded-2xl bg-white border border-surface/40 flex flex-col justify-between space-y-4 shadow-sm hover:shadow-md hover:border-primary/20 transition-all duration-300"
+                  >
+                    <div className="space-y-2">
+                      <div className="flex items-center justify-between">
+                        <span className="font-serif text-lg font-bold text-text-dark tracking-wide">
+                          {brand.name}
+                        </span>
+                        <span className="text-[9px] font-mono uppercase tracking-wider text-accent bg-accent/15 px-2.5 py-0.5 rounded-full font-bold">
+                          {brand.specialty}
+                        </span>
+                      </div>
+                      <p className="text-xs text-text-light leading-relaxed">
+                        {brand.description}
+                      </p>
+                    </div>
+
+                    <div className="pt-2 border-t border-surface/20 flex justify-between items-center">
+                      <span className="text-[10px] text-text-light font-mono font-semibold">
+                        PDF CATALOG
+                      </span>
+                      <a
+                        href={brand.catalogPath}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 rounded-full bg-primary hover:bg-primary/95 text-white px-4 py-2 text-xs font-semibold shadow-sm transition-all duration-300"
+                      >
+                        <Eye className="h-3.5 w-3.5" />
+                        View Catalog
+                      </a>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </motion.div>
+          </div>
+        )}
+      </AnimatePresence>
     </div>
   );
 }

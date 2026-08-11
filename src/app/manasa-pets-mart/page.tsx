@@ -40,7 +40,7 @@ export default async function Page() {
             "@context": "https://schema.org",
             "@type": "PetStore",
             "name": "Manasa Pets Mart",
-            "image": "https://www.manasavetpharma.com/gallery/mart/hero-banner.webp",
+            "image": "https://www.manasavetpharma.com/gallery/mart/store%20front.webp",
             "@id": "https://www.manasavetpharma.com/manasa-pets-mart",
             "url": "https://www.manasavetpharma.com/manasa-pets-mart",
             "telephone": "+91 97423 52112",

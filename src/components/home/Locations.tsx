@@ -14,7 +14,8 @@ export default function Locations() {
       hours: 'Monday – Saturday:\n10:00 AM – 8:30 PM\n\nSunday:\n10:00 AM – 12:00 PM',
       mapUrl: 'https://maps.google.com/?q=Buddy+Kitty+Hospital+Shivamogga',
       type: 'Hospital Core',
-      color: 'border-accent text-accent bg-accent/5'
+      color: 'border-accent text-accent bg-accent/5',
+      image: '/gallery/hospital/reception-showcase.webp'
     },
     {
       name: 'Manasa Vet Pharma (Garden Area)',
@@ -23,7 +24,8 @@ export default function Locations() {
       hours: 'Monday – Saturday:\n9:30 AM – 8:45 PM\n\nSunday Closed',
       mapUrl: 'https://maps.google.com/?q=Garden+Area+Shivamogga',
       type: 'Prescription Pharmacy',
-      color: 'border-primary text-primary bg-primary/5'
+      color: 'border-primary text-primary bg-primary/5',
+      image: '/gallery/pharma/IMG_8034.webp'
     },
     {
       name: 'Manasa Pets Mart',
@@ -32,7 +34,8 @@ export default function Locations() {
       hours: 'Monday – Saturday:\n10:00 AM – 9:00 PM\n\nSunday:\n10:00 AM – 2:00 PM',
       mapUrl: 'https://maps.google.com/?q=Manasa+Pets+Mart+Shivamogga',
       type: 'Companion Retail',
-      color: 'border-secondary text-secondary bg-secondary/5'
+      color: 'border-secondary text-secondary bg-secondary/5',
+      image: '/gallery/mart/store front.webp'
     },
     {
       name: 'Manasa Vet Pharma (Wholesale Depot)',
@@ -41,7 +44,28 @@ export default function Locations() {
       hours: 'Monday – Saturday:\n10:00 AM – 7:30 PM\n\nSunday Closed',
       mapUrl: 'https://maps.google.com/?q=Kote+Old+Barline+Road+Shivamogga',
       type: 'B2B Apothecary',
-      color: 'border-accent text-accent bg-accent/5'
+      color: 'border-accent text-accent bg-accent/5',
+      image: '/gallery/wholesale/about-division.webp'
+    },
+    {
+      name: 'Pet Step Integrated Supplies Pvt Ltd',
+      address: 'Garden Area Main Road,\nNear Gopi Circle,\nShivamogga,\nKarnataka – 577201',
+      phone: '+91 89514 45659',
+      hours: 'Monday – Saturday:\n9:30 AM – 7:00 PM\n\nSunday Closed',
+      mapUrl: 'https://maps.google.com/?q=Pet+Step+Integrated+Supplies+Shivamogga',
+      type: 'Wholesale Depot',
+      color: 'border-secondary text-secondary bg-secondary/5',
+      image: '/gallery/pet-step/about.webp'
+    },
+    {
+      name: 'Manasa Vet Pharma – Sirsi',
+      address: 'JRFJ+7HG, Ground Floor,\nGP Center Court Rd,\nYellapur Rd, Sirsi,\nKarnataka – 581401',
+      phone: '8105885598',
+      hours: 'Monday – Friday:\n9:00 AM – 8:30 PM\n\nSaturday:\n9:00 AM – 8:30 PM\n\nSunday Closed',
+      mapUrl: 'https://maps.google.com/?q=JRFJ%2B7HG+Sirsi+Karnataka',
+      type: 'Veterinary Pharmacy / Retail',
+      color: 'border-primary text-primary bg-primary/5',
+      image: '/gallery/pharma/manasa-vet-pharma-sirsi.webp'
     }
   ];
 
@@ -73,7 +97,7 @@ export default function Locations() {
             Our Physical Outlets & Locations
           </h2>
           <p className="text-sm sm:text-base text-text-light leading-relaxed">
-            Visit any of our physical centers in Shivamogga for immediate clinical treatments, prescriptions, or B2B supply collections.
+            Visit any of our physical centers in Shivamogga and Sirsi for immediate clinical treatments, prescriptions, or B2B supply collections.
           </p>
         </div>
 
@@ -83,7 +107,7 @@ export default function Locations() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: '-100px' }}
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
         >
           {locations.map((loc, idx) => (
             <motion.article 

@@ -13,7 +13,7 @@ export interface CompanyDetails {
 export const companyDetails: CompanyDetails = {
   name: "Manasa Vet Ecosystem",
   tagline: "Precision Veterinary Pharmaceuticals & Companion Medical Care",
-  globalEmail: "info@manasavetpharma.com",
+  globalEmail: "sales@manasavetpharma.com",
   globalPhone: "+91 98765 43210",
   headquarters: "GSKM Road, Shivamogga, Karnataka, India",
   aboutOverview: "Manasa Vet Ecosystem is the leading animal healthcare network in Shivamogga, managing integrated retail pharmacies, a state-of-the-art veterinary hospital, bulk apothecary distribution, and reliable cold-chain vaccine logistics. We are committed to supplying certified diagnostics and therapeutic treatments for your loyal companions and professional veterinary clinics.",
