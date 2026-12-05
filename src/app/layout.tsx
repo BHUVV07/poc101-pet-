@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import GlobalLayoutWrapper from "../components/common/GlobalLayoutWrapper";
 
@@ -91,6 +92,7 @@ export default function RootLayout({
 
       <body className="min-h-full flex flex-col bg-brand-bg text-text-dark">
         <GlobalLayoutWrapper>{children}</GlobalLayoutWrapper>
+        <Analytics />
       </body>
     </html>
   );
